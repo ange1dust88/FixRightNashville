@@ -1,11 +1,11 @@
 import React from "react";
-import ServiceCard from "./ServiceCard";
+import ServiceCard from "./ui/ServiceCard";
 
 function OurServices() {
   return (
-    <div className="py-32 container mx-auto px-4">
+    <div className="pt-32 container mx-auto px-4 ">
       <h2 className="uppercase text-gray-950 text-center pb-16 text-5xl font-semibold">
-        list of <span className="text-red-500">services</span> we provide
+        list of <span className="text-rose-500">services</span> we provide
       </h2>
 
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">

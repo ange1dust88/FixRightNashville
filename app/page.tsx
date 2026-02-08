@@ -1,8 +1,9 @@
 import Image from "next/image";
-import Header from "./components/header";
-import Hero from "./components/hero";
-import AboutUs from "./components/about-us";
-import OurServices from "./components/our-services";
+import Header from "../components/header";
+import Hero from "../components/hero";
+import AboutUs from "../components/about-us";
+import OurServices from "../components/our-services";
+import OurWorks from "../components/our-works";
 
 export default function Home() {
   return (
@@ -11,6 +12,7 @@ export default function Home() {
       <Hero />
       <AboutUs />
       <OurServices />
+      <OurWorks />
     </div>
   );
 }
