@@ -3,7 +3,7 @@ import ServiceCard from "./ui/ServiceCard";
 
 function OurServices() {
   return (
-    <div className="pt-32 container mx-auto px-4 ">
+    <div className="py-32 container mx-auto px-8 lg:px-16 ">
       <h2 className="uppercase text-gray-950 text-center pb-16 text-5xl font-semibold">
         list of <span className="text-rose-500">services</span> we provide
       </h2>

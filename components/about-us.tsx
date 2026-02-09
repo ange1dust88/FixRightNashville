@@ -2,8 +2,8 @@ import React from "react";
 
 function AboutUs() {
   return (
-    <div className="pt-32 container mx-auto px-4">
-      <h2 className="uppercase text-gray-950 text-center pb-16 text-5xl font-semibold">
+    <div className="py-32 container mx-auto px-16">
+      <h2 className="uppercase text-gray-950 text-center px-8 lg:px-16 text-5xl font-semibold">
         Why <span className="text-rose-500">FixRight</span> is Right for You
       </h2>
 

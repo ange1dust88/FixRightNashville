@@ -1,0 +1,56 @@
+import React from "react";
+
+function Footer() {
+  return (
+    <footer className="text-gray-950 py-8">
+      <div className="container mx-auto px-8 lg:px-16 flex flex-col md:flex-row justify-between gap-8 uppercase">
+        <div className="flex flex-col">
+          <h2 className="font-bold text-red-600 text-xl">FixRight </h2>
+        </div>
+
+        <div className="flex flex-col space-y-6">
+          <div className="flex flex-col">
+            <span className="font-semibold text-gray-500">Phone</span>{" "}
+            <a href="tel:+1 470 629 7525" className="hover:text-rose-500">
+              +1 470 629 7525
+            </a>
+          </div>
+          <div className="flex flex-col">
+            <span className="font-semibold text-gray-500">Email</span>{" "}
+            <a
+              href="mailto:fixrightnashville@gmail.com"
+              className="hover:text-rose-500"
+            >
+              fixrightnashville@gmail.com
+            </a>
+          </div>
+          <div className="flex flex-col">
+            <span className="font-semibold text-gray-500">Working Hours</span>{" "}
+            10:00 - 20:00 Mon-Sun
+          </div>
+        </div>
+
+        <div className="flex flex-col space-y-2">
+          <span className="font-semibold">Social Media</span>
+          <div className="flex flex-col space-y-1">
+            <a href="#" className="hover:text-rose-500">
+              Instagram
+            </a>
+            <a href="#" className="hover:text-rose-500">
+              WhatsApp
+            </a>
+            <a href="https://www.facebook.com/" className="hover:text-rose-500">
+              FaceBook
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div className="mt-8 text-sm text-gray-500 text-center">
+        © 2026 FixRight. All rights reserved.
+      </div>
+    </footer>
+  );
+}
+
+export default Footer;
