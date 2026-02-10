@@ -13,7 +13,7 @@ const letter: Variants = {
     y: 0,
     transition: {
       duration: 0.4,
-      ease: [0.4, 0, 0.2, 1], // ✅
+      ease: [0.4, 0, 0.2, 1],
     },
   },
 };
@@ -43,7 +43,7 @@ function HeroTitle() {
       className="text-4xl md:text-6xl lg:text-7xl xl:text-8xl uppercase font-semibold text-center mb-2 text-shadow-2xl text-white"
     >
       {renderText("FixRight ")}
-      <span className="text-rose-500">
+      <span className="">
         {renderText("Handyman")}
         <br />
         {renderText(" Service")}

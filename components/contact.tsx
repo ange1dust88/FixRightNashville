@@ -3,7 +3,7 @@ import RevealOnScroll from "./ui/RevealOnScroll";
 
 function Contact() {
   return (
-    <section className="py-22 bg-zinc-900 text-white" id="contact">
+    <section className="py-22 bg-[#161615] text-white" id="contact">
       <RevealOnScroll>
         <div className="container mx-auto px-9 lg:px-16 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
           <div>
@@ -45,7 +45,7 @@ function Contact() {
 
             <button
               type="submit"
-              className="w-full bg-white text-gray-900 py-3 text-lg font-medium hover:bg-rose-500 hover:text-white transition uppercase"
+              className="w-full bg-white text-black border border-white py-3 text-lg font-medium hover:bg-black hover:text-white transition uppercase duration-300"
             >
               Get a Free Quote
             </button>

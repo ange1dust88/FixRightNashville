@@ -46,7 +46,7 @@ function Header() {
       <header
         className={`fixed top-0 w-full z-40 transition-all duration-300 ${
           scrolled
-            ? "bg-white shadow-md"
+            ? "bg-[#ae7b46] shadow-md"
             : "bg-linear-to-b from-neutral-900/90 to-transparent"
         }`}
       >
@@ -54,14 +54,14 @@ function Header() {
           <a href="#" className="flex flex-col leading-tight">
             <span
               className={`text-xl font-bold tracking-wide transition-colors ${
-                scrolled ? "text-rose-500" : "text-white"
+                scrolled ? "text-white" : "text-white"
               }`}
             >
               FixRight Nashville
             </span>
             <span
               className={`text-sm transition-colors ${
-                scrolled ? "text-gray-700" : "text-white/90"
+                scrolled ? "text-white" : "text-white/90"
               }`}
             >
               Home Repairs • Furniture Assembly
@@ -75,8 +75,8 @@ function Header() {
                 onClick={() => handleScroll(item)}
                 className={`transition ${
                   scrolled
-                    ? "text-gray-700 hover:text-rose-500"
-                    : "text-white hover:text-rose-500"
+                    ? "text-white hover:text-white/80"
+                    : "text-white hover:text-white/80"
                 }`}
               >
                 {item}
@@ -88,8 +88,8 @@ function Header() {
             href="tel:+14706297525"
             className={`hidden lg:flex items-center px-4 py-1 border transition ${
               scrolled
-                ? "border-gray-700 text-gray-700 hover:bg-rose-500 hover:border-rose-500 hover:text-white"
-                : "border-white text-white hover:bg-rose-500 hover:border-rose-500 hover:text-white"
+                ? "border-white text-white bg-black/20 hover:bg-black hover:border-black hover:text-white duration-400"
+                : "border-white text-white bg-black/20 hover:bg-black hover:border-black hover:text-white duration-400"
             }`}
           >
             +1 470 629 7525
@@ -140,7 +140,7 @@ function Header() {
               <button
                 key={item}
                 onClick={() => handleScroll(item)}
-                className="text-gray-800 hover:text-rose-500 transition text-left"
+                className="text-gray-800 hover:text-gray-400 duration-300 transition text-left"
               >
                 {item}
               </button>
@@ -152,10 +152,16 @@ function Header() {
               SOCIALS
             </span>
             <div className="mt-4 flex flex-col gap-3">
-              <a href="#" className="hover:text-rose-500 transition">
+              <a
+                href="#"
+                className="text-gray-800 hover:text-gray-400 duration-300 transition"
+              >
                 Instagram
               </a>
-              <a href="#" className="hover:text-rose-500 transition">
+              <a
+                href="#"
+                className="text-gray-800 hover:text-gray-400 duration-300 transition"
+              >
                 Telegram
               </a>
             </div>
@@ -163,8 +169,7 @@ function Header() {
 
           <a
             href="tel:+14706297525"
-            className="mt-auto border border-gray-800 px-4 py-2 text-center
-              hover:bg-rose-500 hover:border-rose-500 hover:text-white transition"
+            className="mt-auto border py-2 flex justify-center border-black text-black  hover:bg-black hover:border-black hover:text-white duration-400"
           >
             +1 470 629 7525
           </a>

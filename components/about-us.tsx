@@ -6,7 +6,7 @@ function AboutUs() {
     <div className="py-22 container mx-auto px-8 lg:px-16">
       <RevealOnScroll>
         <h2 className="uppercase text-gray-950 text-center pb-16 text-5xl font-semibold">
-          Why <span className="text-rose-500">FixRight</span> is Right for You
+          Why <span className="">FixRight</span> is Right for You
         </h2>
       </RevealOnScroll>
 

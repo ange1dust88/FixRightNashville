@@ -7,7 +7,7 @@ function Footer() {
       <div className="container mx-auto px-8 lg:px-16 flex flex-col md:flex-row justify-between gap-8 uppercase">
         <RevealOnScroll>
           <div className="flex flex-col">
-            <h2 className="font-bold text-rose-500 text-4xl">FixRight </h2>
+            <h2 className="font-bold  text-4xl">FixRight </h2>
           </div>
         </RevealOnScroll>
 
@@ -16,7 +16,7 @@ function Footer() {
             <div className="flex flex-col space-y-6">
               <div className="flex flex-col">
                 <span className="font-semibold text-gray-500">Phone</span>{" "}
-                <a href="tel:+1 470 629 7525" className="hover:text-rose-500">
+                <a href="tel:+1 470 629 7525" className="hover:text-black/70">
                   +1 470 629 7525
                 </a>
               </div>
@@ -24,7 +24,7 @@ function Footer() {
                 <span className="font-semibold text-gray-500">Email</span>{" "}
                 <a
                   href="mailto:fixrightnashville@gmail.com"
-                  className="hover:text-rose-500"
+                  className="hover:text-black/70"
                 >
                   fixrightnashville@gmail.com
                 </a>
@@ -42,15 +42,15 @@ function Footer() {
             <div className="flex flex-col space-y-2">
               <span className="font-semibold">Social Media</span>
               <div className="flex flex-col space-y-1">
-                <a href="#" className="hover:text-rose-500">
+                <a href="#" className="hover:text-black/70">
                   Instagram
                 </a>
-                <a href="#" className="hover:text-rose-500">
+                <a href="#" className="hover:text-black/70">
                   WhatsApp
                 </a>
                 <a
                   href="https://www.facebook.com/"
-                  className="hover:text-rose-500"
+                  className="hover:text-black/70"
                 >
                   FaceBook
                 </a>

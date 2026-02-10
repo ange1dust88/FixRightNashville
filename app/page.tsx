@@ -12,7 +12,7 @@ import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
-    <div className="bg-zinc-50 font-sans">
+    <div className="bg-[#f6f1eb] font-sans">
       <Header />
       <Hero />
       <AboutUs />

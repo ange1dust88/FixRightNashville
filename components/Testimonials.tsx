@@ -16,7 +16,7 @@ function Testimonials() {
     <section className="py-22 container mx-auto px-8 lg:px-16" id="reviews">
       <RevealOnScroll>
         <h2 className="uppercase text-gray-950 text-center mb-4 text-5xl font-semibold">
-          What <span className="text-rose-500">Our Customers</span> Are Saying
+          What <span className="">Our Customers</span> Are Saying
         </h2>
         <p className="text-center mb-16 text-lg">
           Reviews from{" "}
@@ -24,7 +24,7 @@ function Testimonials() {
             href=" https://www.thumbtack.com/tn/antioch/handyman/fixright-nashville/service/562898019708526607"
             target="_blank"
             rel="noopener noreferrer"
-            className="underline hover:text-rose-500 duration-200"
+            className="underline hover:text-gray-700 duration-200"
           >
             Thumbtack
           </a>

@@ -17,7 +17,7 @@ function TestimonialsCard({ name, text, rating, img }: TestimonialsCardProps) {
             xmlns="http://www.w3.org/2000/svg"
             viewBox="0 0 576 512"
             className={`w-5 h-5 ${
-              index < rating ? "text-rose-500" : "text-gray-300"
+              index < rating ? "text-[#fbbf24]" : "text-gray-300"
             }`}
             fill="currentColor"
           >

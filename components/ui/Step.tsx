@@ -10,9 +10,9 @@ interface StepProps {
 function Step({ step, title, description, iconPath }: StepProps) {
   return (
     <div className="relative flex flex-col items-center text-center">
-      <div className="relative z-10 w-20 h-20 flex items-center justify-center rounded-full bg-rose-500 text-white font-semibold text-lg mb-6">
+      <div className="relative z-10 w-20 h-20 flex items-center justify-center rounded-full bg-black  font-semibold text-lg mb-6">
         <svg
-          className="text-gray-950"
+          className="text-white"
           width={42}
           height={42}
           fill="currentColor"
@@ -22,7 +22,7 @@ function Step({ step, title, description, iconPath }: StepProps) {
           <path d={iconPath} />
         </svg>
       </div>
-      <h3 className="text-xl font-semibold text-gray-950 my-2 uppercase">
+      <h3 className="text-xl font-semibold text-black my-2 uppercase">
         {step} - {title}
       </h3>
 
