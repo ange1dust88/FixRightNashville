@@ -1,17 +1,9 @@
 "use client";
 
 import { motion } from "framer-motion";
+import { Variants } from "framer-motion";
 
-const container = {
-  hidden: {},
-  visible: {
-    transition: {
-      staggerChildren: 0.035,
-    },
-  },
-};
-
-const letter = {
+const letter: Variants = {
   hidden: {
     opacity: 0,
     y: 20,
@@ -20,8 +12,17 @@ const letter = {
     opacity: 1,
     y: 0,
     transition: {
-      duration: 0.3,
-      ease: "easeOut",
+      duration: 0.4,
+      ease: [0.4, 0, 0.2, 1], // ✅
+    },
+  },
+};
+
+const container = {
+  hidden: {},
+  visible: {
+    transition: {
+      staggerChildren: 0.035,
     },
   },
 };
