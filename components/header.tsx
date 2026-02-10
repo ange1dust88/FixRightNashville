@@ -51,7 +51,7 @@ function Header() {
         }`}
       >
         <div className="lg:container mx-auto px-6 py-3 flex items-center justify-between relative">
-          <div className="flex flex-col leading-tight">
+          <a href="#" className="flex flex-col leading-tight">
             <span
               className={`text-xl font-bold tracking-wide transition-colors ${
                 scrolled ? "text-rose-500" : "text-white"
@@ -66,7 +66,7 @@ function Header() {
             >
               Home Repairs • Furniture Assembly
             </span>
-          </div>
+          </a>
 
           <nav className="hidden lg:flex gap-8 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
             {NAV_ITEMS.map((item) => (
