@@ -10,7 +10,7 @@ import {
 } from "@/components/ui/carousel";
 import Autoplay from "embla-carousel-autoplay";
 
-function Testimonails() {
+function Testimonials() {
   return (
     <section className="py-22 container mx-auto px-8 lg:px-16" id="reviews">
       <h2 className="uppercase text-gray-950 text-center mb-4 text-5xl font-semibold">
@@ -123,4 +123,4 @@ function Testimonails() {
   );
 }
 
-export default Testimonails;
+export default Testimonials;

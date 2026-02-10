@@ -7,7 +7,7 @@ import OurWorks from "../components/our-works";
 import HowItWorks from "@/components/how-it-works";
 import FAQ from "@/components/FAQ";
 import Contact from "@/components/contact";
-import Testimonails from "@/components/testimonials";
+import Testimonials from "@/components/testimonials";
 import Footer from "@/components/footer";
 
 export default function Home() {
@@ -19,7 +19,7 @@ export default function Home() {
       <OurServices />
       <OurWorks />
       <HowItWorks />
-      <Testimonails />
+      <Testimonials />
       <FAQ />
       <Contact />
       <Footer />
