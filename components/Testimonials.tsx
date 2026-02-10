@@ -1,3 +1,4 @@
+"use client";
 import React from "react";
 import TestimonialsCard from "./ui/TestimonialsCard";
 import {
@@ -7,14 +8,15 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
+import Autoplay from "embla-carousel-autoplay";
 
 function Testimonails() {
   return (
-    <section className="py-32 container mx-auto px-8 lg:px-16">
+    <section className="py-22 container mx-auto px-8 lg:px-16" id="reviews">
       <h2 className="uppercase text-gray-950 text-center mb-4 text-5xl font-semibold">
         What <span className="text-rose-500">Our Customers</span> Are Saying
       </h2>
-      <p className="text-center mb-20 text-lg">
+      <p className="text-center mb-16 text-lg">
         Reviews from{" "}
         <a
           href=" https://www.thumbtack.com/tn/antioch/handyman/fixright-nashville/service/562898019708526607"
@@ -27,11 +29,16 @@ function Testimonails() {
       </p>
 
       <Carousel
-        className="w-full"
+        className="w-full relative"
         opts={{
           align: "start",
           slidesToScroll: 1,
         }}
+        plugins={[
+          Autoplay({
+            delay: 6000,
+          }),
+        ]}
       >
         <CarouselContent className="-ml-4">
           <CarouselItem className="pl-4 basis-1/1 md:basis-1/2 lg:basis-1/4">
@@ -109,6 +116,8 @@ function Testimonails() {
             />
           </CarouselItem>
         </CarouselContent>
+        <CarouselNext className="absolute top-8 right-4" />
+        <CarouselPrevious className="absolute top-8 right-16 left-auto" />
       </Carousel>
     </section>
   );

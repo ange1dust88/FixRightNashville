@@ -6,19 +6,36 @@ import {
   AccordionItem,
   AccordionTrigger,
 } from "@/components/ui/accordion";
+import ScrollButton from "./ui/ScrollButton";
 
 function FAQ() {
   return (
-    <section className="py-32 container mx-auto px-8 lg:px-16">
-      <h2 className="uppercase text-gray-950 text-center pb-20 text-5xl font-semibold">
-        Frequently Asked <span className="text-rose-500">Questions</span>
-      </h2>
+    <section
+      className="py-22 container mx-auto px-8 lg:px-16 flex flex-col lg:flex-row gap-8  justify-between"
+      id="faq"
+    >
+      <div>
+        <h2 className="uppercase text-gray-950 text-5xl font-semibold">
+          Answering
+          <span className="text-rose-500">
+            {" "}
+            <br /> your questions
+          </span>
+        </h2>
+        <p className="text-xl text-gray-600 my-4">
+          Got more questions? Send us your enquiry below
+        </p>
+
+        <ScrollButton variant="ghost" id="contact">
+          get in touch
+        </ScrollButton>
+      </div>
 
       <Accordion
         type="single"
         collapsible
         defaultValue="servives"
-        className="max-w-2xl mx-auto"
+        className="lg:w-2xl w-full "
       >
         <AccordionItem value="servives">
           <AccordionTrigger className="text-lg">

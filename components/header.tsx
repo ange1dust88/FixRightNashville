@@ -1,88 +1,176 @@
 "use client";
+
 import { useState, useEffect } from "react";
-import Link from "next/link";
+
+const NAV_ITEMS = ["Services", "Portfolio", "Reviews", "FAQ", "Contact"];
 
 function Header() {
   const [scrolled, setScrolled] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      if (window.scrollY > 150) {
-        setScrolled(true);
-      } else {
-        setScrolled(false);
-      }
-    };
-
-    window.addEventListener("scroll", handleScroll);
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
+    const onScroll = () => setScrolled(window.scrollY > 150);
+    window.addEventListener("scroll", onScroll);
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  return (
-    <header
-      className={`w-full fixed top-0 z-50 transition-all duration-300 ${
-        scrolled ? "bg-white shadow-md" : "bg-transparent"
-      }`}
-    >
-      <div className="mx-auto relative flex items-center justify-between px-8 py-2">
-        <div className="flex flex-col items-center justify-center text-gray-700">
-          <h1
-            className={`text-2xl font-bold tracking-wider transition-colors duration-300 ${
-              scrolled ? "text-rose-500" : "text-white"
-            }`}
-          >
-            FixRight Nashville
-          </h1>
-          <h2
-            className={`tracking-tighter transition-colors duration-300 ${
-              scrolled ? "text-gray-700" : "text-white"
-            }`}
-          >
-            Home Repairs • Furniture Assembly
-          </h2>
-        </div>
+  useEffect(() => {
+    const onResize = () => setMenuOpen(false);
+    window.addEventListener("resize", onResize);
+    return () => window.removeEventListener("resize", onResize);
+  }, []);
 
-        <nav className="absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2 hidden md:flex space-x-8">
-          {["Services", "Portfolio", "About", "Contact"].map((item) => (
-            <Link
-              key={item}
-              href={`#${item.toLowerCase()}`}
-              className={`transition ${
-                scrolled
-                  ? "text-gray-700 hover:text-rose-500"
-                  : "text-white hover:text-rose-300"
+  useEffect(() => {
+    document.body.style.overflow = menuOpen ? "hidden" : "auto";
+    return () => {
+      document.body.style.overflow = "auto";
+    };
+  }, [menuOpen]);
+
+  const burgerColor = menuOpen
+    ? "bg-gray-950"
+    : scrolled
+      ? "bg-gray-950"
+      : "bg-white";
+
+  const handleScroll = (id: string) => {
+    const element = document.getElementById(id.toLowerCase());
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth", block: "start" });
+      setMenuOpen(false);
+    }
+  };
+
+  return (
+    <>
+      <header
+        className={`fixed top-0 w-full z-40 transition-all duration-300 ${
+          scrolled
+            ? "bg-white shadow-md"
+            : "bg-linear-to-b from-neutral-900/90 to-transparent"
+        }`}
+      >
+        <div className="lg:container mx-auto px-6 py-3 flex items-center justify-between relative">
+          <div className="flex flex-col leading-tight">
+            <span
+              className={`text-xl font-bold tracking-wide transition-colors ${
+                scrolled ? "text-rose-500" : "text-white"
               }`}
             >
-              {item}
-            </Link>
-          ))}
-        </nav>
+              FixRight Nashville
+            </span>
+            <span
+              className={`text-sm transition-colors ${
+                scrolled ? "text-gray-700" : "text-white/90"
+              }`}
+            >
+              Home Repairs • Furniture Assembly
+            </span>
+          </div>
 
-        <div className="hidden md:block">
+          <nav className="hidden lg:flex gap-8 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
+            {NAV_ITEMS.map((item) => (
+              <button
+                key={item}
+                onClick={() => handleScroll(item)}
+                className={`transition ${
+                  scrolled
+                    ? "text-gray-700 hover:text-rose-500"
+                    : "text-white hover:text-rose-500"
+                }`}
+              >
+                {item}
+              </button>
+            ))}
+          </nav>
+
           <a
             href="tel:+14706297525"
-            className={`flex items-center px-3 py-1 border rounded-lg transition ${
+            className={`hidden lg:flex items-center px-4 py-1 border transition ${
               scrolled
-                ? "border-gray-700 text-gray-700 hover:bg-rose-500 hover:border-red-500 hover:text-white"
-                : "border-white text-white hover:bg-rose-500 hover:border-red-500 hover:text-white"
+                ? "border-gray-700 text-gray-700 hover:bg-rose-500 hover:border-rose-500 hover:text-white"
+                : "border-white text-white hover:bg-rose-500 hover:border-rose-500 hover:text-white"
             }`}
           >
             +1 470 629 7525
           </a>
         </div>
+      </header>
+      <button
+        onClick={() => setMenuOpen(!menuOpen)}
+        className="fixed top-4 right-4 w-8 h-8 flex items-center justify-center z-50 lg:hidden"
+        aria-label="Toggle menu"
+      >
+        <span
+          className={`absolute w-6 h-0.5 transition-all duration-300 ${
+            menuOpen ? "rotate-45" : "-translate-y-2"
+          } ${burgerColor}`}
+        />
+        <span
+          className={`absolute w-6 h-0.5 transition-opacity duration-200 ${
+            menuOpen ? "opacity-0" : "opacity-100"
+          } ${burgerColor}`}
+        />
+        <span
+          className={`absolute w-6 h-0.5 transition-all duration-300 ${
+            menuOpen ? "-rotate-45" : "translate-y-2"
+          } ${burgerColor}`}
+        />
+      </button>
 
-        <div className="md:hidden">
-          <button
-            className={`focus:outline-none ${scrolled ? "text-gray-700" : "text-white"}`}
+      <div
+        onClick={() => setMenuOpen(false)}
+        className={`fixed inset-0 bg-black/50 z-40 transition-opacity duration-300 ${
+          menuOpen ? "opacity-100 visible" : "opacity-0 invisible"
+        }`}
+      />
+
+      <aside
+        className={`fixed top-0 right-0 h-screen w-72 bg-white z-40
+          transform transition-transform duration-300
+          ${menuOpen ? "translate-x-0" : "translate-x-full"}`}
+      >
+        <div className="p-6 flex flex-col h-full gap-8">
+          <span className="text-xs tracking-widest text-gray-400">
+            NAVIGATION
+          </span>
+
+          <nav className="flex flex-col gap-4 text-lg font-medium">
+            {NAV_ITEMS.map((item) => (
+              <button
+                key={item}
+                onClick={() => handleScroll(item)}
+                className="text-gray-800 hover:text-rose-500 transition text-left"
+              >
+                {item}
+              </button>
+            ))}
+          </nav>
+
+          <div>
+            <span className="text-xs tracking-widest text-gray-400">
+              SOCIALS
+            </span>
+            <div className="mt-4 flex flex-col gap-3">
+              <a href="#" className="hover:text-rose-500 transition">
+                Instagram
+              </a>
+              <a href="#" className="hover:text-rose-500 transition">
+                Telegram
+              </a>
+            </div>
+          </div>
+
+          <a
+            href="tel:+14706297525"
+            className="mt-auto border border-gray-800 px-4 py-2 text-center
+              hover:bg-rose-500 hover:border-rose-500 hover:text-white transition"
           >
-            ☰
-          </button>
+            +1 470 629 7525
+          </a>
         </div>
-      </div>
-    </header>
+      </aside>
+    </>
   );
 }
 

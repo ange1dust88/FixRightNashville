@@ -5,10 +5,10 @@ import AboutUs from "../components/about-us";
 import OurServices from "../components/our-services";
 import OurWorks from "../components/our-works";
 import HowItWorks from "@/components/how-it-works";
-import Testimonails from "@/components/Testimonials";
 import FAQ from "@/components/FAQ";
 import Contact from "@/components/contact";
-import Footer from "@/components/Footer";
+import Testimonails from "@/components/testimonials";
+import Footer from "@/components/footer";
 
 export default function Home() {
   return (

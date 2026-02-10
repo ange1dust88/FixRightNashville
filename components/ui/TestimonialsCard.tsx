@@ -9,7 +9,7 @@ interface TestimonialsCardProps {
 
 function TestimonialsCard({ name, text, rating, img }: TestimonialsCardProps) {
   return (
-    <div className="bg-white p-6 rounded-xl border border-gray-200 shadow-sm flex flex-col justify-between h-full">
+    <div className="bg-white p-6  border border-gray-200 shadow-sm flex flex-col justify-between h-full">
       <div className="flex mb-4">
         {Array.from({ length: 5 }).map((_, index) => (
           <svg
@@ -26,11 +26,15 @@ function TestimonialsCard({ name, text, rating, img }: TestimonialsCardProps) {
         ))}
       </div>
 
-      <p className="text-gray-600 mb-6 leading-relaxed">“{text}”</p>
+      <p className="text-gray-600 mb-6 select-none">“{text}”</p>
 
       <div className="flex items-center justify-start text-sm gap-4">
-        <img src={img} alt={name} className="h-12 w-12 rounded-[50%]" />
-        <span className="font-semibold text-gray-950">{name}</span>
+        <img
+          src={img}
+          alt={name}
+          className="h-12 w-12 rounded-[50%] select-none"
+        />
+        <span className="font-semibold text-gray-950 select-none">{name}</span>
       </div>
     </div>
   );

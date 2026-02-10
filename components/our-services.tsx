@@ -3,7 +3,7 @@ import ServiceCard from "./ui/ServiceCard";
 
 function OurServices() {
   return (
-    <div className="py-32 container mx-auto px-8 lg:px-16 ">
+    <div className="py-22 container mx-auto px-8 lg:px-16 " id="services">
       <h2 className="uppercase text-gray-950 text-center pb-16 text-5xl font-semibold">
         list of <span className="text-rose-500">services</span> we provide
       </h2>
@@ -36,7 +36,11 @@ function OurServices() {
         <ServiceCard
           title="Doors, Windows and Hardware"
           iconPath="M32 64C32 28.7 60.7 0 96 0L352 0c35.3 0 64 28.7 64 64l0 384c17.7 0 32 14.3 32 32s-14.3 32-32 32L32 512c-17.7 0-32-14.3-32-32s14.3-32 32-32L32 64zM320 288a32 32 0 1 0 0-64 32 32 0 1 0 0 64z"
-          items={["Door and window repair", "Lock and handle replacement"]}
+          items={[
+            "Door and window repair",
+            "Lock and handle replacement",
+            "Hinge repair and replacement",
+          ]}
           imageSrc="services-3.jpg"
           alt="Doors, Windows and Hardware"
         />
@@ -44,7 +48,11 @@ function OurServices() {
         <ServiceCard
           title="Outdoor Maintenance"
           iconPath="M224-32c7 0 13.7 3.1 18.3 8.5l136 160c6.1 7.1 7.4 17.1 3.5 25.6S369.4 176 360 176l-24.9 0 75.2 88.5c6.1 7.1 7.4 17.1 3.5 25.6S401.4 304 392 304l-38.5 0 88.8 104.5c6.1 7.1 7.4 17.1 3.5 25.6S433.4 448 424 448l-168 0 0 64c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-64-168 0c-9.4 0-17.9-5.4-21.8-13.9s-2.6-18.5 3.5-25.6L94.5 304 56 304c-9.4 0-17.9-5.4-21.8-13.9s-2.6-18.5 3.5-25.6L112.9 176 88 176c-9.4 0-17.9-5.4-21.8-13.9s-2.6-18.5 3.5-25.6l136-160C210.3-28.9 217-32 224-32z"
-          items={["Outdoor maintenance"]}
+          items={[
+            "Outdoor maintenance",
+            "Fence repair and maintenance",
+            "Gate adjustment and repair",
+          ]}
           imageSrc="services-4.jpg"
           alt="Outdoor Maintenance"
         />
