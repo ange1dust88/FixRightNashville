@@ -7,8 +7,8 @@ import OurWorks from "../components/our-works";
 import HowItWorks from "@/components/how-it-works";
 import FAQ from "@/components/FAQ";
 import Contact from "@/components/contact";
-import Testimonials from "@/components/testimonials";
-import Footer from "@/components/footer";
+import Testimonials from "@/components/Testimonials";
+import Footer from "@/components/Footer";
 
 export default function Home() {
   return (
