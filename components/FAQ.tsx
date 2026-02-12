@@ -17,10 +17,7 @@ function FAQ() {
           <div>
             <h2 className="uppercase text-gray-950 text-5xl font-semibold">
               Answering
-              <span className="">
-                {" "}
-                <br /> your questions
-              </span>
+              <br /> your questions
             </h2>
             <p className="text-xl text-gray-600 my-4">
               Got more questions? Send us your enquiry below

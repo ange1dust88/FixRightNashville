@@ -2,6 +2,7 @@ import React from "react";
 import ScrollButton from "./ui/ScrollButton";
 import HeroTitle from "./ui/HeroTitle";
 import AnimationAppear from "./ui/Animation";
+import Image from "next/image";
 
 function Hero() {
   return (
@@ -22,9 +23,11 @@ function Hero() {
           </ScrollButton>
         </AnimationAppear>
       </div>
-      <img
-        src="heroImg.jpg"
+      <Image
+        src="/heroImg.jpg"
         alt="hero"
+        fill
+        priority
         className=" absolute h-full w-full object-cover"
       />
     </div>

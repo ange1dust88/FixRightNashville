@@ -8,7 +8,7 @@ function HowItWorks() {
       <div className=" container mx-auto px-8 lg:px-16">
         <RevealOnScroll>
           <h2 className="uppercase text-gray-950 text-center pb-16 text-5xl font-semibold">
-            how <span className="">it works</span>
+            how it works
           </h2>
         </RevealOnScroll>
 

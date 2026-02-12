@@ -1,4 +1,3 @@
-import React from "react";
 import RevealOnScroll from "./ui/RevealOnScroll";
 
 function AboutUs() {
@@ -6,7 +5,7 @@ function AboutUs() {
     <div className="py-22 container mx-auto px-8 lg:px-16">
       <RevealOnScroll>
         <h2 className="uppercase text-gray-950 text-center pb-16 text-5xl font-semibold">
-          Why <span className="">FixRight</span> is Right for You
+          Why FixRight is Right for You
         </h2>
       </RevealOnScroll>
 

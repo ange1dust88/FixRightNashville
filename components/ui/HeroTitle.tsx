@@ -4,35 +4,30 @@ import { motion } from "framer-motion";
 import { Variants } from "framer-motion";
 
 const letter: Variants = {
-  hidden: {
-    opacity: 0,
-    y: 20,
-  },
+  hidden: { opacity: 0, y: 20 },
   visible: {
     opacity: 1,
     y: 0,
-    transition: {
-      duration: 0.4,
-      ease: [0.4, 0, 0.2, 1],
-    },
+    transition: { duration: 0.4, ease: [0.4, 0, 0.2, 1] },
   },
 };
 
-const container = {
+const container: Variants = {
   hidden: {},
-  visible: {
-    transition: {
-      staggerChildren: 0.035,
-    },
-  },
+  visible: { transition: { staggerChildren: 0.035 } },
 };
 
-const renderText = (text: string) =>
-  text.split("").map((char, index) => (
-    <motion.span key={index} variants={letter} className="inline-block">
-      {char === " " ? "\u00A0" : char}
-    </motion.span>
-  ));
+const renderWord = (word: string) => (
+  <motion.span className="inline-block mr-1" key={word}>
+    {word.split("").map((char, idx) => (
+      <motion.span key={idx} variants={letter} className="inline-block">
+        {char === " " ? "\u00A0" : char}
+      </motion.span>
+    ))}
+  </motion.span>
+);
+
+const renderText = (text: string) => text.split(" ").map(renderWord);
 
 function HeroTitle() {
   return (
@@ -40,15 +35,12 @@ function HeroTitle() {
       variants={container}
       initial="hidden"
       animate="visible"
-      className="text-4xl md:text-6xl lg:text-7xl xl:text-8xl uppercase font-semibold text-center mb-2 text-shadow-2xl text-white"
+      className="text-4xl md:text-6xl lg:text-7xl xl:text-8xl uppercase font-semibold text-center mb-2 text-shadow-2xl text-white whitespace-normal break-words"
     >
-      {renderText("FixRight ")}
-      <span className="">
-        {renderText("Handyman")}
-        <br />
-        {renderText(" Service")}
-      </span>
-      {renderText(" in Nashville")}
+      {renderText("FixRight")}
+      {renderText("Handyman")}
+      <br />
+      {renderText("Service in Nashville")}
     </motion.h1>
   );
 }

@@ -16,7 +16,7 @@ function Testimonials() {
     <section className="py-22 container mx-auto px-8 lg:px-16" id="reviews">
       <RevealOnScroll>
         <h2 className="uppercase text-gray-950 text-center mb-4 text-5xl font-semibold">
-          What <span className="">Our Customers</span> Are Saying
+          What Our Customers Are Saying
         </h2>
         <p className="text-center mb-16 text-lg">
           Reviews from{" "}

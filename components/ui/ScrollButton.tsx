@@ -18,7 +18,7 @@ const ScrollButton = ({ id, variant, children }: ScrollButtonProps) => {
 
   const className =
     variant === "white"
-      ? "flex justify-center text-base px-4 md:py-2 lg:px-6 lg:py-3 lg:text-lg transition mx-auto mt-10 shadow uppercase  bg-white hover:bg-black hover:text-white duration-400 text-gray-950 "
+      ? "flex justify-center text-base px-4 py-1 md:py-2 lg:px-6 lg:py-3 lg:text-lg transition mx-auto mt-10 shadow uppercase  bg-white hover:bg-black hover:text-white duration-400 text-gray-950 "
       : "flex items-center px-4 py-2 text-lg uppercase border border-black text-black  hover:bg-black hover:border-black hover:text-white duration-400";
 
   return (

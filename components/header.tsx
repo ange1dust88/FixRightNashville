@@ -27,11 +27,7 @@ function Header() {
     };
   }, [menuOpen]);
 
-  const burgerColor = menuOpen
-    ? "bg-gray-950"
-    : scrolled
-      ? "bg-gray-950"
-      : "bg-white";
+  const burgerColor = menuOpen ? "bg-gray-950" : "bg-white";
 
   const handleScroll = (id: string) => {
     const element = document.getElementById(id.toLowerCase());
@@ -52,18 +48,10 @@ function Header() {
       >
         <div className="lg:container mx-auto px-6 py-3 flex items-center justify-between relative">
           <a href="#" className="flex flex-col leading-tight">
-            <span
-              className={`text-xl font-bold tracking-wide transition-colors ${
-                scrolled ? "text-white" : "text-white"
-              }`}
-            >
+            <span className="text-xl font-bold tracking-wide transition-colors text-white ">
               FixRight Nashville
             </span>
-            <span
-              className={`text-sm transition-colors ${
-                scrolled ? "text-white" : "text-white/90"
-              }`}
-            >
+            <span className="text-sm transition-colors text-white">
               Home Repairs • Furniture Assembly
             </span>
           </a>
@@ -73,11 +61,7 @@ function Header() {
               <button
                 key={item}
                 onClick={() => handleScroll(item)}
-                className={`transition ${
-                  scrolled
-                    ? "text-white hover:text-white/80"
-                    : "text-white hover:text-white/80"
-                }`}
+                className="transition text-white hover:text-white/80"
               >
                 {item}
               </button>
@@ -86,11 +70,7 @@ function Header() {
 
           <a
             href="tel:+14706297525"
-            className={`hidden lg:flex items-center px-4 py-1 border transition ${
-              scrolled
-                ? "border-white text-white bg-black/20 hover:bg-black hover:border-black hover:text-white duration-400"
-                : "border-white text-white bg-black/20 hover:bg-black hover:border-black hover:text-white duration-400"
-            }`}
+            className="hidden lg:flex items-center px-4 py-1 border transition border-white text-white bg-black/20 hover:bg-black hover:border-black hover:text-white duration-400"
           >
             +1 470 629 7525
           </a>

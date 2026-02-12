@@ -8,7 +8,7 @@ function OurServices() {
       <div className="container mx-auto px-8 lg:px-16">
         <RevealOnScroll>
           <h2 className="uppercase text-gray-950 text-center pb-16 text-5xl font-semibold">
-            list of <span className="">services</span> we provide
+            list of services we provide
           </h2>
         </RevealOnScroll>
 

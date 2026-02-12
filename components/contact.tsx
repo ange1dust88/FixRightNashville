@@ -1,9 +1,8 @@
-import React from "react";
 import RevealOnScroll from "./ui/RevealOnScroll";
 
 function Contact() {
   return (
-    <section className="py-22 bg-[#161615] text-white" id="contact">
+    <section className="py-22" id="contact">
       <RevealOnScroll>
         <div className="container mx-auto px-9 lg:px-16 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
           <div>
@@ -23,7 +22,7 @@ function Contact() {
               <input
                 type="text"
                 placeholder="Name"
-                className="w-full bg-transparent border-b border-gray-600 py-1 text-white placeholder-gray-500 focus:outline-none focus:border-white"
+                className="w-full bg-transparent border-b border-gray-600 py-1 text-black placeholder-gray-500 focus:outline-none focus:border-black"
               />
             </div>
 
@@ -31,7 +30,7 @@ function Contact() {
               <input
                 type="email"
                 placeholder="Email"
-                className="w-full bg-transparent border-b border-gray-600 py-1 text-white placeholder-gray-500 focus:outline-none focus:border-white"
+                className="w-full bg-transparent border-b border-gray-600 py-1 text-black placeholder-gray-500 focus:outline-none focus:border-black"
               />
             </div>
 
@@ -39,24 +38,20 @@ function Contact() {
               <input
                 type="tel"
                 placeholder="Phone"
-                className="w-full bg-transparent border-b border-gray-600 py-1 text-white placeholder-gray-500 focus:outline-none focus:border-white"
+                className="w-full bg-transparent border-b border-gray-600 py-1 text-black placeholder-gray-500 focus:outline-none focus:border-black"
               />
             </div>
 
             <button
               type="submit"
-              className="w-full bg-white text-black border border-white py-3 text-lg font-medium hover:bg-black hover:text-white transition uppercase duration-300"
+              className="w-full border border-black text-black py-3 text-lg font-medium hover:bg-black hover:text-white transition uppercase duration-400"
             >
               Get a Free Quote
             </button>
 
             <p className="text-sm text-gray-500 text-center">
               By clicking the button, you agree to the processing of personal
-              data and accept our{" "}
-              <span className="underline cursor-pointer hover:text-white">
-                Privacy Policy
-              </span>
-              .
+              data.
             </p>
           </form>
         </div>
