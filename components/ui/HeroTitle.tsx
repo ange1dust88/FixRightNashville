@@ -18,7 +18,7 @@ const container: Variants = {
 };
 
 const renderWord = (word: string) => (
-  <motion.span className="inline-block mr-1" key={word}>
+  <motion.span className="inline-block mr-2 lg:mr-6" key={word}>
     {word.split("").map((char, idx) => (
       <motion.span key={idx} variants={letter} className="inline-block">
         {char === " " ? "\u00A0" : char}
@@ -35,7 +35,7 @@ function HeroTitle() {
       variants={container}
       initial="hidden"
       animate="visible"
-      className="text-4xl md:text-6xl lg:text-7xl xl:text-8xl uppercase font-semibold text-center mb-2 text-shadow-2xl text-white whitespace-normal break-words"
+      className="text-4xl md:text-6xl lg:text-7xl xl:text-8xl uppercase font-semibold text-center mb-2 text-shadow-2xl text-white whitespace-normal wrap-break-word"
     >
       {renderText("FixRight")}
       {renderText("Handyman")}

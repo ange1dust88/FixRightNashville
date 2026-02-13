@@ -43,25 +43,45 @@ function Header() {
         className={`fixed top-0 w-full z-40 transition-all duration-300 ${
           scrolled
             ? "bg-[#ae7b46] shadow-md"
-            : "bg-linear-to-b from-neutral-900/90 to-transparent"
+            : "bg-linear-to-b from-neutral-900/70 to-transparent"
         }`}
       >
         <div className="lg:container mx-auto px-6 py-3 flex items-center justify-between relative">
-          <a href="#" className="flex flex-col leading-tight">
+          <button
+            onClick={() => handleScroll("hero")}
+            className="flex flex-col leading-tight cursor-pointer"
+          >
             <span className="text-xl font-bold tracking-wide transition-colors text-white ">
               FixRight Nashville
             </span>
             <span className="text-sm transition-colors text-white">
               Home Repairs • Furniture Assembly
             </span>
-          </a>
+          </button>
 
           <nav className="hidden lg:flex gap-8 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
             {NAV_ITEMS.map((item) => (
               <button
                 key={item}
                 onClick={() => handleScroll(item)}
-                className="transition text-white hover:text-white/80"
+                className="
+                  relative
+                  text-white
+                  cursor-pointer
+                  transition-colors
+                  after:content-['']
+                  after:absolute
+                  after:left-1/2
+                  after:bottom-0
+                  after:h-0.5
+                  after:w-0
+                  after:bg-white
+                  after:transition-all
+                  after:duration-300
+                  after:origin-center
+                  hover:after:w-full
+                  hover:after:left-0
+                "
               >
                 {item}
               </button>
@@ -78,7 +98,7 @@ function Header() {
       </header>
       <button
         onClick={() => setMenuOpen(!menuOpen)}
-        className="fixed top-4 right-4 w-8 h-8 flex items-center justify-center z-50 lg:hidden"
+        className="fixed top-4 right-4 w-8 h-8 flex items-center justify-center z-50 lg:hidden cursor-pointer"
         aria-label="Toggle menu"
       >
         <span
@@ -111,7 +131,7 @@ function Header() {
           ${menuOpen ? "translate-x-0" : "translate-x-full"}`}
       >
         <div className="p-6 flex flex-col h-full gap-8">
-          <span className="text-xs tracking-widest text-gray-400">
+          <span className="text-xs tracking-widest text-gray-600">
             NAVIGATION
           </span>
 
@@ -120,7 +140,7 @@ function Header() {
               <button
                 key={item}
                 onClick={() => handleScroll(item)}
-                className="text-gray-800 hover:text-gray-400 duration-300 transition text-left"
+                className="text-gray-800 hover:text-gray-400 duration-300 transition text-left cursor-pointer"
               >
                 {item}
               </button>
@@ -128,19 +148,19 @@ function Header() {
           </nav>
 
           <div>
-            <span className="text-xs tracking-widest text-gray-400">
+            <span className="text-xs tracking-widest text-gray-600">
               SOCIALS
             </span>
             <div className="mt-4 flex flex-col gap-3">
               <a
                 href="#"
-                className="text-gray-800 hover:text-gray-400 duration-300 transition"
+                className="text-gray-800 hover:text-gray-400 duration-300 transition text-lg "
               >
                 Instagram
               </a>
               <a
                 href="#"
-                className="text-gray-800 hover:text-gray-400 duration-300 transition"
+                className="text-gray-800 hover:text-gray-400 duration-300 transition text-lg "
               >
                 Telegram
               </a>

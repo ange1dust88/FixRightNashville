@@ -13,7 +13,7 @@ function AboutUs() {
         <RevealOnScroll>
           <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-16">
             <div className="max-w-lg">
-              <h3 className="text-gray-950 font-semibold mb-4 text-3xl text-balance">
+              <h3 className="text-gray-950 font-semibold mb-4 text-4xl text-balance">
                 Need a reliable handyman in Nashville?
               </h3>
               <p className="text-gray-500 leading-relaxed text-lg ">
@@ -33,7 +33,7 @@ function AboutUs() {
         <RevealOnScroll>
           <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-16">
             <div className="max-w-lg order-1 md:order-2">
-              <h3 className="text-gray-950 font-semibold mb-4 text-3xl text-balance">
+              <h3 className="text-gray-950 font-semibold mb-4 text-4xl text-balance">
                 Looking for help with home or apartment repairs?
               </h3>
               <p className="text-gray-500 leading-relaxed text-lg">
@@ -54,7 +54,7 @@ function AboutUs() {
         <RevealOnScroll>
           <div className="grid grid-cols-1 md:grid-cols-2 items-center gap-16">
             <div className="max-w-lg">
-              <h3 className="text-gray-950 font-semibold mb-4 text-3xl text-balance">
+              <h3 className="text-gray-950 font-semibold mb-4 text-4xl text-balance">
                 Want quality work without the hassle?
               </h3>
               <p className="text-gray-500 leading-relaxed text-lg">

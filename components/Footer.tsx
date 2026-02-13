@@ -27,7 +27,7 @@ function Footer() {
                 <span className="font-semibold text-gray-300">Email</span>{" "}
                 <a
                   href="mailto:fixrightnashville@gmail.com"
-                  className="text-gray-300/70"
+                  className="hover:text-gray-300/70"
                 >
                   fixrightnashville@gmail.com
                 </a>

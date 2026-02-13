@@ -36,144 +36,143 @@ function OurWorks() {
           <CarouselContent className="-ml-4">
             <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
               <OurWorksCard
-                title="work1"
                 images={[
-                  "/ourWorks/work1/work1_1.webp",
-                  "/ourWorks/work1/work1_2.webp",
-                  "/ourWorks/work1/work1_3.webp",
-                  "/ourWorks/work1/work1_4.webp",
+                  "/ourWorks/work1/work1_1.jpg",
+                  "/ourWorks/work1/work1_2.jpg",
+                  "/ourWorks/work1/work1_3.jpg",
+                  "/ourWorks/work1/work1_4.jpg",
                 ]}
               />
             </CarouselItem>
 
             <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
               <OurWorksCard
-                title="work2"
                 images={[
-                  "/ourWorks/work2/work2_1.webp",
-                  "/ourWorks/work2/work2_2.webp",
-                  "/ourWorks/work2/work2_3.webp",
-                  "/ourWorks/work2/work2_4.webp",
-                  "/ourWorks/work2/work2_5.webp",
+                  "/ourWorks/work2/work2_1.jpg",
+                  "/ourWorks/work2/work2_2.jpg",
+                  "/ourWorks/work2/work2_3.jpg",
+                  "/ourWorks/work2/work2_4.jpg",
+                  "/ourWorks/work2/work2_5.jpg",
                 ]}
               />
             </CarouselItem>
 
             <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
               <OurWorksCard
-                title="work3"
                 images={[
-                  "/ourWorks/work3/work3_1.webp",
-                  "/ourWorks/work3/work3_2.webp",
-                  "/ourWorks/work3/work3_3.webp",
-                  "/ourWorks/work3/work3_4.webp",
-                  "/ourWorks/work3/work3_5.webp",
-                  "/ourWorks/work3/work3_6.webp",
+                  "/ourWorks/work3/work3_1.jpg",
+                  "/ourWorks/work3/work3_2.jpg",
+                  "/ourWorks/work3/work3_3.jpg",
+                  "/ourWorks/work3/work3_4.jpg",
+                  "/ourWorks/work3/work3_5.jpg",
+                  "/ourWorks/work3/work3_6.jpg",
+                  "/ourWorks/work3/work3_7.jpg",
                 ]}
               />
             </CarouselItem>
 
             <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
               <OurWorksCard
-                title="work4"
                 images={[
-                  "/ourWorks/work4/work4_1.webp",
-                  "/ourWorks/work4/work4_2.webp",
-                  "/ourWorks/work4/work4_3.webp",
-                  "/ourWorks/work4/work4_4.webp",
-                  "/ourWorks/work4/work4_5.webp",
-                  "/ourWorks/work4/work4_6.webp",
-                  "/ourWorks/work4/work4_7.webp",
-                  "/ourWorks/work4/work4_8.webp",
-                  "/ourWorks/work4/work4_9.webp",
-                  "/ourWorks/work4/work4_10.webp",
-                  "/ourWorks/work4/work4_11.webp",
-                  "/ourWorks/work4/work4_12.webp",
-                  "/ourWorks/work4/work4_13.webp",
+                  "/ourWorks/work4/work4_1.jpg",
+                  "/ourWorks/work4/work4_2.jpg",
+                  "/ourWorks/work4/work4_3.jpg",
+                  "/ourWorks/work4/work4_4.jpg",
+                  "/ourWorks/work4/work4_5.jpg",
+                  "/ourWorks/work4/work4_6.jpg",
+                  "/ourWorks/work4/work4_7.jpg",
+                  "/ourWorks/work4/work4_8.jpg",
+                  "/ourWorks/work4/work4_9.jpg",
+                  "/ourWorks/work4/work4_10.jpg",
+                  "/ourWorks/work4/work4_11.jpg",
+                  "/ourWorks/work4/work4_12.jpg",
+                  "/ourWorks/work4/work4_13.jpg",
                 ]}
               />
             </CarouselItem>
 
             <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
               <OurWorksCard
-                title="work5"
                 images={[
-                  "/ourWorks/work5/work5_1.webp",
-                  "/ourWorks/work5/work5_2.webp",
+                  "/ourWorks/work5/work5_1.jpg",
+                  "/ourWorks/work5/work5_2.jpg",
                 ]}
               />
             </CarouselItem>
 
             <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
               <OurWorksCard
-                title="work6"
                 images={[
-                  "/ourWorks/work6/work6_1.webp",
-                  "/ourWorks/work6/work6_2.webp",
-                  "/ourWorks/work6/work6_3.webp",
+                  "/ourWorks/work6/work6_1.jpg",
+                  "/ourWorks/work6/work6_2.jpg",
+                  "/ourWorks/work6/work6_3.jpg",
                 ]}
               />
             </CarouselItem>
 
             <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
               <OurWorksCard
-                title="work7"
                 images={[
-                  "/ourWorks/work7/work7_1.webp",
-                  "/ourWorks/work7/work7_2.webp",
-                  "/ourWorks/work7/work7_3.webp",
+                  "/ourWorks/work7/work7_1.jpg",
+                  "/ourWorks/work7/work7_2.jpg",
+                  "/ourWorks/work7/work7_3.jpg",
                 ]}
               />
             </CarouselItem>
 
             <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
               <OurWorksCard
-                title="work8"
                 images={[
-                  "/ourWorks/work8/work8_1.webp",
-                  "/ourWorks/work8/work8_2.webp",
-                  "/ourWorks/work8/work8_3.webp",
-                  "/ourWorks/work8/work8_4.webp",
-                  "/ourWorks/work8/work8_5.webp",
+                  "/ourWorks/work8/work8_1.jpg",
+                  "/ourWorks/work8/work8_2.jpg",
+                  "/ourWorks/work8/work8_3.jpg",
+                  "/ourWorks/work8/work8_4.jpg",
+                  "/ourWorks/work8/work8_5.jpg",
                 ]}
               />
             </CarouselItem>
 
             <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
               <OurWorksCard
-                title="work9"
                 images={[
-                  "/ourWorks/work9/work9_1.webp",
-                  "/ourWorks/work9/work9_2.webp",
-                  "/ourWorks/work9/work9_3.webp",
-                  "/ourWorks/work9/work9_4.webp",
-                  "/ourWorks/work9/work9_5.webp",
+                  "/ourWorks/work9/work9_1.jpg",
+                  "/ourWorks/work9/work9_2.jpg",
+                  "/ourWorks/work9/work9_3.jpg",
+                  "/ourWorks/work9/work9_4.jpg",
+                  "/ourWorks/work9/work9_5.jpg",
                 ]}
               />
             </CarouselItem>
 
             <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
               <OurWorksCard
-                title="work10"
                 images={[
-                  "/ourWorks/work10/work10_1.webp",
-                  "/ourWorks/work10/work10_2.webp",
-                  "/ourWorks/work10/work10_3.webp",
-                  "/ourWorks/work10/work10_4.webp",
+                  "/ourWorks/work10/work10_1.jpg",
+                  "/ourWorks/work10/work10_2.jpg",
+                  "/ourWorks/work10/work10_3.jpg",
+                  "/ourWorks/work10/work10_4.jpg",
                 ]}
               />
             </CarouselItem>
 
             <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
-              <OurWorksCard
-                title="work11"
-                images={[
-                  "/ourWorks/work11/work11_1.webp",
-                  "/ourWorks/work11/work11_2.webp",
-                  "/ourWorks/work11/work11_3.webp",
-                  "/ourWorks/work11/work11_4.webp",
-                ]}
-              />
+              <OurWorksCard images={["/ourWorks/work12/work12_1.jpg"]} />
+            </CarouselItem>
+
+            <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
+              <OurWorksCard images={["/ourWorks/work13/work13_1.jpg"]} />
+            </CarouselItem>
+
+            <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
+              <OurWorksCard images={["/ourWorks/work14/work14_1.jpg"]} />
+            </CarouselItem>
+
+            <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
+              <OurWorksCard images={["/ourWorks/work15/work15_1.jpg"]} />
+            </CarouselItem>
+
+            <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
+              <OurWorksCard images={["/ourWorks/work16/work16_1.jpg"]} />
             </CarouselItem>
           </CarouselContent>
 

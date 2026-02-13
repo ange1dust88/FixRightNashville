@@ -6,7 +6,10 @@ import Image from "next/image";
 
 function Hero() {
   return (
-    <div className="relative h-screen flex justify-center items-center">
+    <div
+      className="relative h-screen flex justify-center items-center"
+      id="hero"
+    >
       <div className="z-1 bg-gray-900 absolute h-full w-full opacity-30"></div>
       <div className="z-2">
         <HeroTitle />
