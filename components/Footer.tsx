@@ -18,7 +18,7 @@ function Footer() {
                 <span className="font-semibold text-gray-300">Phone</span>{" "}
                 <a
                   href="tel:+1 470 629 7525"
-                  className="hover:text-gray-300/70"
+                  className="hover:text-gray-300/70 transition duration-400"
                 >
                   +1 470 629 7525
                 </a>
@@ -27,7 +27,7 @@ function Footer() {
                 <span className="font-semibold text-gray-300">Email</span>{" "}
                 <a
                   href="mailto:fixrightnashville@gmail.com"
-                  className="hover:text-gray-300/70"
+                  className="hover:text-gray-300/70 transition duration-400"
                 >
                   fixrightnashville@gmail.com
                 </a>
@@ -45,15 +45,21 @@ function Footer() {
             <div className="flex flex-col space-y-2">
               <span className="font-semibold">Social Media</span>
               <div className="flex flex-col space-y-1">
-                <a href="#" className="hover:text-gray-300/70">
+                <a
+                  href="#"
+                  className="hover:text-gray-300/70 transition duration-400"
+                >
                   Instagram
                 </a>
-                <a href="#" className="hover:text-gray-300/70">
+                <a
+                  href="#"
+                  className="hover:text-gray-300/70 transition duration-400"
+                >
                   WhatsApp
                 </a>
                 <a
                   href="https://www.facebook.com/"
-                  className="hover:text-gray-300/70"
+                  className="hover:text-gray-300/70 transition duration-400"
                 >
                   FaceBook
                 </a>
