@@ -35,7 +35,10 @@ function Footer() {
                 <span className="font-semibold text-gray-300">
                   Working Hours
                 </span>
-                <time dateTime="08:00-18:00">8:00 - 18:00 Mon-Sun</time>
+                <div className="flex items-center gap-1">
+                  <time dateTime="08:00">8:00</time> -{" "}
+                  <time dateTime="18:00">18:00</time> Mon-Sun
+                </div>
               </div>
             </div>
           </RevealOnScroll>
