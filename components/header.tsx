@@ -51,7 +51,11 @@ function Header() {
             onClick={() => handleScroll("hero")}
             className="flex flex-col leading-tight cursor-pointer"
           >
-            <img src="FixRightLogo.png" alt="FixRight" className="h-18" />
+            <img
+              src="fixright-handyman-nashville.png"
+              alt="FixRight Handyman Services Nashville"
+              className="h-18"
+            />
           </button>
 
           <nav className="hidden lg:flex gap-8 absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2">
@@ -148,17 +152,21 @@ function Header() {
             </span>
             <div className="mt-4 flex flex-col gap-3">
               <a
-                href="#"
+                href="https://www.instagram.com/__fixrightnashville__"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="text-gray-800 hover:text-gray-400 duration-400 transition text-lg "
               >
                 Instagram
               </a>
+              {/*
               <a
                 href="#"
                 className="text-gray-800 hover:text-gray-400 duration-400 transition text-lg "
               >
                 Telegram
               </a>
+               */}
             </div>
           </div>
 

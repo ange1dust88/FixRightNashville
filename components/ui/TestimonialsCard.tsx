@@ -31,7 +31,7 @@ function TestimonialsCard({ name, text, rating, img }: TestimonialsCardProps) {
       <div className="flex items-center justify-start text-sm gap-4">
         <img
           src={img}
-          alt={name}
+          alt={`Avatar of ${name}`}
           className="h-12 w-12 rounded-[50%] select-none"
         />
         <span className="font-semibold text-gray-950 select-none">{name}</span>

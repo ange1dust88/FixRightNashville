@@ -1,5 +1,3 @@
-import React from "react";
-
 interface ServiceCardTypes {
   title: string;
   iconPath: any;
@@ -23,6 +21,7 @@ function ServiceCard({
         <img src={imageSrc} alt={alt} className="w-full h-full object-cover" />
       </div>
       <svg
+        aria-hidden="true"
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 512 512"
         height={72}

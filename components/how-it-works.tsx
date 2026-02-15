@@ -1,10 +1,9 @@
-import React from "react";
 import Step from "./ui/Step";
 import RevealOnScroll from "./ui/RevealOnScroll";
 
 function HowItWorks() {
   return (
-    <section id="services" className="bg-[#edeae1] py-22">
+    <section className="bg-[#edeae1] py-22" id="how-it-works">
       <div className=" container mx-auto px-8 lg:px-16">
         <div className="relative grid grid-cols-1 md:grid-cols-4 lg:gap-0 gap-16">
           <RevealOnScroll>

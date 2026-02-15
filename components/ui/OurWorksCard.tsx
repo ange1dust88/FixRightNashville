@@ -27,6 +27,7 @@ function OurWorksCard({ images }: OurWorksCardProps) {
         <img
           src={images[images.length - 1]}
           loading="lazy"
+          alt={`Handyman work preview in Nashville, TN`}
           className="w-full h-full max-w-125 max-h-100 object-cover"
         />
       </div>
@@ -51,7 +52,7 @@ function OurWorksCard({ images }: OurWorksCardProps) {
                       <div className="h-full w-full flex items-center justify-center">
                         <img
                           src={img}
-                          alt={`${index + 1}`}
+                          alt={`Handyman work example ${index + 1} in Nashville, TN`}
                           className="max-h-full max-w-full object-contain"
                         />
                       </div>

@@ -6,7 +6,7 @@ import Image from "next/image";
 
 function Hero() {
   return (
-    <div
+    <section
       className="relative h-screen flex justify-center items-center"
       id="hero"
     >
@@ -28,12 +28,12 @@ function Hero() {
       </div>
       <Image
         src="/heroImg.jpg"
-        alt="hero"
+        alt="Professional handyman services in Nashville by FixRight"
         fill
         priority
         className=" absolute h-full w-full object-cover"
       />
-    </div>
+    </section>
   );
 }
 

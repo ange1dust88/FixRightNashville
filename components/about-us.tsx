@@ -2,7 +2,7 @@ import RevealOnScroll from "./ui/RevealOnScroll";
 
 function AboutUs() {
   return (
-    <div className="py-22 container mx-auto px-8 lg:px-16">
+    <section className="py-22 container mx-auto px-8 lg:px-16" id="about-us">
       <RevealOnScroll>
         <h2 className="uppercase text-gray-950 text-center pb-16 text-5xl font-semibold">
           Why FixRight is Right for You
@@ -25,7 +25,7 @@ function AboutUs() {
             <img
               src="about-us1.jpg"
               className="w-full max-h-96 object-cover justify-self-end"
-              alt="Handyman at work"
+              alt="Professional handyman repairing a home in Nashville, TN"
             />
           </div>
         </RevealOnScroll>
@@ -46,7 +46,7 @@ function AboutUs() {
               src="about-us2.jpg"
               className="w-full max-h-96 object-cover justify-self-end 
                order-2 md:order-1"
-              alt="Handyman at work"
+              alt="Handyman performing apartment repair and maintenance work"
             />
           </div>
         </RevealOnScroll>
@@ -65,12 +65,12 @@ function AboutUs() {
             <img
               src="about-us3.jpg"
               className="w-full max-h-96 object-cover justify-self-end"
-              alt="Handyman at work"
+              alt="Quality home repair and finishing work by FixRight handyman"
             />
           </div>
         </RevealOnScroll>
       </div>
-    </div>
+    </section>
   );
 }
 

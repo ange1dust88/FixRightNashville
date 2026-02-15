@@ -13,7 +13,7 @@ import RevealOnScroll from "./ui/RevealOnScroll";
 
 function OurWorks() {
   return (
-    <div className="py-22 container mx-auto px-8 lg:px-16" id="portfolio">
+    <section className="py-22 container mx-auto px-8 lg:px-16" id="portfolio">
       <RevealOnScroll>
         <h2 className="uppercase text-gray-950 text-center pb-16 text-5xl font-semibold">
           see Our Works
@@ -180,7 +180,7 @@ function OurWorks() {
           <CarouselNext className="absolute -top-8 left-12" />
         </Carousel>
       </RevealOnScroll>
-    </div>
+    </section>
   );
 }
 

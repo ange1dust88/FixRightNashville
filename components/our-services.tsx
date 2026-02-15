@@ -1,4 +1,3 @@
-import React from "react";
 import ServiceCard from "./ui/ServiceCard";
 import RevealOnScroll from "./ui/RevealOnScroll";
 
@@ -23,7 +22,7 @@ function OurServices() {
                 "General home repairs",
               ]}
               imageSrc="services-1.webp"
-              alt="Interior Repairs"
+              alt="Interior repairs handyman service in Nashville, TN"
             />
 
             <ServiceCard
@@ -35,7 +34,7 @@ function OurServices() {
                 "TV mounting",
               ]}
               imageSrc="services-2.jpg"
-              alt="Installation and Assembly"
+              alt="Installation and Assembly in Nashville, TN"
             />
 
             <ServiceCard
@@ -47,7 +46,7 @@ function OurServices() {
                 "Hinge repair and replacement",
               ]}
               imageSrc="services-3.jpg"
-              alt="Doors, Windows and Hardware"
+              alt="Doors, Windows and Hardware handyman service in Nashville, TN"
             />
 
             <ServiceCard
@@ -59,7 +58,7 @@ function OurServices() {
                 "Gate adjustment and repair",
               ]}
               imageSrc="services-4.jpg"
-              alt="Outdoor Maintenance"
+              alt="Outdoor Maintenance in Nashville, TN"
             />
           </div>
         </RevealOnScroll>

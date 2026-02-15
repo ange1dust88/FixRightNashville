@@ -1,4 +1,3 @@
-import React from "react";
 import RevealOnScroll from "./ui/RevealOnScroll";
 
 function Footer() {
@@ -17,7 +16,7 @@ function Footer() {
               <div className="flex flex-col">
                 <span className="font-semibold text-gray-300">Phone</span>{" "}
                 <a
-                  href="tel:+1 470 629 7525"
+                  href="tel:+14706297525"
                   className="hover:text-gray-300/70 transition duration-400"
                 >
                   +1 470 629 7525
@@ -35,8 +34,8 @@ function Footer() {
               <div className="flex flex-col">
                 <span className="font-semibold text-gray-300">
                   Working Hours
-                </span>{" "}
-                10:00 - 20:00 Mon-Sun
+                </span>
+                <time dateTime="08:00-18:00">8:00 - 18:00 Mon-Sun</time>
               </div>
             </div>
           </RevealOnScroll>
@@ -46,11 +45,14 @@ function Footer() {
               <span className="font-semibold">Social Media</span>
               <div className="flex flex-col space-y-1">
                 <a
-                  href="#"
                   className="hover:text-gray-300/70 transition duration-400"
+                  href="https://www.instagram.com/__fixrightnashville__"
+                  target="_blank"
+                  rel="noopener noreferrer"
                 >
                   Instagram
                 </a>
+                {/*
                 <a
                   href="#"
                   className="hover:text-gray-300/70 transition duration-400"
@@ -63,6 +65,7 @@ function Footer() {
                 >
                   FaceBook
                 </a>
+                 */}
               </div>
             </div>
           </RevealOnScroll>
