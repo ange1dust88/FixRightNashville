@@ -40,9 +40,9 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://fixrightnashvill.vercel.app/fixright-handyman-nashville.png", // change to https://www.fixrightnashville.com/
+        url: "https://www.fixrightnashville.com/og-fixright-handyman-nashville.png",
         width: 480,
-        height: 320,
+        height: 480,
         alt: "FixRight Handyman Services in Nashville, TN",
       },
     ],
