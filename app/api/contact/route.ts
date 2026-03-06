@@ -7,7 +7,7 @@ export async function POST(req: any) {
     const { name, email, phone } = await req.json();
 
     await resend.emails.send({
-      from: "Website <info@fixrightnashville.com>",
+      from: "Website <noreply@resend.dev>",
       to: "zubbenkolev@gmail.com",
       subject: "New Quote Request",
       html: `
