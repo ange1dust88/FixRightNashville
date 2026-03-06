@@ -8,7 +8,7 @@ export async function POST(req: any) {
 
     await resend.emails.send({
       from: "Website <info@fixrightnashville.com>",
-      to: "fixrightnashville@gmail.com",
+      to: "zubbenkolev@gmail.com",
       subject: "New Quote Request",
       html: `
         <h2>New Request</h2>
