@@ -3,10 +3,11 @@ import { toast } from "sonner";
 import { useState } from "react";
 function MailForm() {
   const [form, setForm] = useState({
-    name: "",
-    email: "",
-    phone: "",
-  });
+  name: "",
+  email: "",
+  phone: "",
+  message: "",
+});
 
   const handleSubmit = async (e: any) => {
     e.preventDefault();
@@ -19,7 +20,7 @@ function MailForm() {
 
     if (res.ok) {
       toast("Request sent!");
-      setForm({ name: "", email: "", phone: "" });
+      setForm({ name: "", email: "", phone: "", message: "" });
     } else {
       toast("Something went wrong");
     }
@@ -57,6 +58,17 @@ function MailForm() {
           className="w-full bg-transparent border-b border-gray-600 py-1 text-black placeholder-gray-500 focus:outline-none focus:border-black"
           value={form.phone}
           onChange={(e) => setForm({ ...form, phone: e.target.value })}
+        />
+      </div>
+
+      <div>
+        <textarea
+          required
+          placeholder="Message"
+          className="w-full bg-transparent border-b border-gray-600 py-1 text-black placeholder-gray-500 focus:outline-none focus:border-black"
+          rows={4}
+          value={form.message}
+          onChange={(e) => setForm({ ...form, message: e.target.value })}
         />
       </div>
 
