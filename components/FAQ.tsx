@@ -23,7 +23,12 @@ function FAQ() {
               Got more questions? Send us your enquiry below
             </p>
 
-            <ScrollButton variant="ghost" id="contact">
+            <ScrollButton
+              variant="ghost"
+              id="contact"
+              event="lead_cta_click"
+              eventParams={{ location: "faq" }}
+            >
               get in touch
             </ScrollButton>
           </div>

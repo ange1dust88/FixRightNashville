@@ -1,15 +1,27 @@
 "use client";
 
 import React from "react";
+import { gtmEvent } from "@/lib/gtm";
 
 interface ScrollButtonProps {
   id: string;
   variant?: "ghost" | "white";
   children: React.ReactNode;
+  event?: string;
+  eventParams?: Record<string, unknown>;
 }
 
-const ScrollButton = ({ id, variant, children }: ScrollButtonProps) => {
-  const handleScroll = () => {
+const ScrollButton = ({
+  id,
+  variant,
+  children,
+  event,
+  eventParams,
+}: ScrollButtonProps) => {
+  const handleClick = () => {
+    if (event) {
+      gtmEvent(event, eventParams);
+    }
     const element = document.getElementById(id.toLowerCase());
     if (element) {
       element.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -22,7 +34,7 @@ const ScrollButton = ({ id, variant, children }: ScrollButtonProps) => {
       : "flex items-center px-4 py-2 text-lg uppercase border border-black text-black  hover:bg-black hover:border-black hover:text-white duration-400 cursor-pointer";
 
   return (
-    <button onClick={handleScroll} className={className}>
+    <button onClick={handleClick} className={className}>
       {children}
     </button>
   );

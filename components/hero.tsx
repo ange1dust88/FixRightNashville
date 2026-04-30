@@ -24,7 +24,12 @@ function Hero() {
         </AnimationAppear>
 
         <AnimationAppear delay={0.6}>
-          <ScrollButton id="contact" variant="white">
+          <ScrollButton
+            id="contact"
+            variant="white"
+            event="lead_cta_click"
+            eventParams={{ location: "hero" }}
+          >
             Get Free Estimate
           </ScrollButton>
         </AnimationAppear>
