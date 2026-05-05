@@ -1,9 +1,11 @@
 "use client";
 import { toast } from "sonner";
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { gtmEvent } from "@/lib/gtm";
 
 function MailForm() {
+  const router = useRouter();
   const [form, setForm] = useState({
     name: "",
     email: "",
@@ -33,7 +35,6 @@ function MailForm() {
             if (data?.lead === true) {
               gtmEvent("generate_lead", { form_location: "contact" });
             }
-            toast("Request sent!");
             setForm({
               name: "",
               email: "",
@@ -41,6 +42,8 @@ function MailForm() {
               message: "",
               website: "",
             });
+            router.push("/thank-you");
+            return;
           } else {
             const data = await res.json().catch(() => ({}));
             toast(data?.error ?? "Something went wrong");
