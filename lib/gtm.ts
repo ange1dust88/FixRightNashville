@@ -4,7 +4,7 @@ declare global {
   }
 }
 
-export const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID;
+export const GTM_ID = process.env.NEXT_PUBLIC_GTM_ID ?? "GTM-PL8LNR74";
 
 export function gtmEvent(
   event: string,
