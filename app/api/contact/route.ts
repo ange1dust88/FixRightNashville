@@ -146,7 +146,7 @@ export async function POST(req: NextRequest) {
     );
 
     await resend.emails.send({
-      from: "FixRight Nashville <noreply@resend.dev>",
+      from: "FixRight Nashville <hello@resend.dev>",
       to: "fixrightnashville@gmail.com",
       replyTo: email,
       subject: `New Quote Request from ${name}`,

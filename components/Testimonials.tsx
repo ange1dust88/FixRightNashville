@@ -50,7 +50,7 @@ function Testimonials() {
                 name="Liudmyla L."
                 rating={5}
                 text="Artur helped us with a bunch of small home fixes — tightening cabinets, adjusting a door, patching a few marks in the drywall. He handled everything with care and didn’t overcharge. Really appreciate good honest work like this."
-                img={"testimonials/testi-2.webp"}
+                img={"/testimonials/testi-2.webp"}
               />
             </CarouselItem>
             <CarouselItem className="pl-4  basis-1/1 md:basis-1/2 lg:basis-1/4">
@@ -58,7 +58,7 @@ function Testimonials() {
                 name="Tetiana Y."
                 rating={5}
                 text="Artur did a great job fixing a hole in our drywall. Showed up on time, worked quick, and the patch looks perfect — you can’t even tell anything was there. Super friendly guy too. Would definitely hire him again"
-                img={"testimonials/testi-3.webp"}
+                img={"/testimonials/testi-3.webp"}
               />
             </CarouselItem>
             <CarouselItem className=" pl-4 basis-1/1 md:basis-1/2 lg:basis-1/4">
@@ -66,7 +66,7 @@ function Testimonials() {
                 name="Julia S."
                 rating={5}
                 text="Hired Artur to paint our guest bedroom and I’m really happy with the result. Clean lines, no mess, and he finished faster than I expected. The room looks brand new now. Highly recommend!"
-                img={"testimonials/testi-4.webp"}
+                img={"/testimonials/testi-4.webp"}
               />
             </CarouselItem>
             <CarouselItem className="pl-4  basis-1/1 md:basis-1/2 lg:basis-1/4">
@@ -74,7 +74,7 @@ function Testimonials() {
                 name="Andrew W."
                 rating={5}
                 text="I needed some shelves and a dresser put together, and Artur knocked it out with no trouble at all. He came prepared, set everything up solid, and even cleaned up the packaging. Great service!"
-                img={"testimonials/testi-5.webp"}
+                img={"/testimonials/testi-5.webp"}
               />
             </CarouselItem>
             <CarouselItem className="pl-4  basis-1/1 md:basis-1/2 lg:basis-1/4">
@@ -82,7 +82,7 @@ function Testimonials() {
                 name="Valentyn P."
                 rating={5}
                 text="We had a couple rough spots and dents on our walls, and Artur patched and painted everything so smooth it looks like a new house. Super professional and very easy to work with. I’ll be calling him again for sure."
-                img={"testimonials/testi-6.webp"}
+                img={"/testimonials/testi-6.webp"}
               />
             </CarouselItem>
 
@@ -91,7 +91,7 @@ function Testimonials() {
                 name="Jacob S."
                 rating={5}
                 text="Artur was on time, and did a great job! Very polite and good at what he does. Would definitely use him again"
-                img={"testimonials/testi-7.webp"}
+                img={"/testimonials/testi-7.webp"}
               />
             </CarouselItem>
 
@@ -100,7 +100,7 @@ function Testimonials() {
                 name="Dmytro L."
                 rating={5}
                 text="Definitely definitely recommended. Everything was done perfectly fast and good price. Thank you so much."
-                img={"testimonials/testi-8.webp"}
+                img={"/testimonials/testi-8.webp"}
               />
             </CarouselItem>
             <CarouselItem className="pl-4  basis-1/1 md:basis-1/2 lg:basis-1/4">
@@ -108,7 +108,7 @@ function Testimonials() {
                 name="Veronica W."
                 rating={5}
                 text="Came in and save me from replacing my frame. Repaired it. Everything worked it well"
-                img={"testimonials/testi-9.webp"}
+                img={"/testimonials/testi-9.webp"}
               />
             </CarouselItem>
             <CarouselItem className="pl-4 basis-1/1 md:basis-1/2 lg:basis-1/4">
@@ -116,7 +116,7 @@ function Testimonials() {
                 name="Jillian J."
                 rating={5}
                 text="Artur and his partner were very punctual everyday because the job took roughly 3 days. Everything was assembled professionally and sturdy. I am very pleased with everything."
-                img={"testimonials/testi-10.webp"}
+                img={"/testimonials/testi-10.webp"}
               />
             </CarouselItem>
           </CarouselContent>

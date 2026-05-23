@@ -1,4 +1,8 @@
+"use client";
+
+import Link from "next/link";
 import RevealOnScroll from "./ui/RevealOnScroll";
+import { gtmEvent } from "@/lib/gtm";
 
 function Footer() {
   return (
@@ -17,6 +21,9 @@ function Footer() {
                 <span className="font-semibold text-gray-300">Phone</span>{" "}
                 <a
                   href="tel:+14706297525"
+                  onClick={() =>
+                    gtmEvent("phone_click", { location: "footer" })
+                  }
                   className="hover:text-gray-300/70 transition duration-400"
                 >
                   +1 470 629 7525
@@ -75,8 +82,22 @@ function Footer() {
         </div>
       </div>
       <RevealOnScroll delay={0.9}>
-        <div className="container mx-auto  mt-8 text-sm text-white text-center border-t pt-8">
-          © 2026 FixRight. All rights reserved.
+        <div className="container mx-auto mt-8 text-sm text-white border-t pt-8 flex flex-col md:flex-row items-center justify-between gap-3 text-center">
+          <span>© 2026 FixRight. All rights reserved.</span>
+          <div className="flex gap-6">
+            <Link
+              href="/privacy"
+              className="hover:text-gray-300/70 transition duration-400"
+            >
+              Privacy Policy
+            </Link>
+            <Link
+              href="/terms"
+              className="hover:text-gray-300/70 transition duration-400"
+            >
+              Terms of Service
+            </Link>
+          </div>
         </div>
       </RevealOnScroll>
     </footer>

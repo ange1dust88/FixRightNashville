@@ -194,7 +194,7 @@ function MailForm() {
           required
           placeholder="Message"
           maxLength={5000}
-          className="w-full bg-transparent border-b border-gray-600 py-1 text-black placeholder-gray-500 focus:outline-none focus:border-black"
+          className="w-full bg-transparent border-b border-gray-600 py-1 text-black placeholder-gray-500 focus:outline-none focus:border-black resize-y min-h-28 max-h-64"
           rows={4}
           value={form.message}
           onChange={(e) => setForm({ ...form, message: e.target.value })}

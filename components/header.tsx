@@ -1,18 +1,29 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Image from "next/image";
+import { Phone } from "lucide-react";
+import { gtmEvent } from "@/lib/gtm";
 
 const NAV_ITEMS = ["Services", "Portfolio", "Reviews", "FAQ", "Contact"];
+const PHONE_HREF = "tel:+14706297525";
+const PHONE_DISPLAY = "+1 470 629 7525";
 
-function Header() {
+interface HeaderProps {
+  solid?: boolean;
+}
+
+function Header({ solid = false }: HeaderProps) {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const isSolid = solid || scrolled;
 
   useEffect(() => {
+    if (solid) return;
     const onScroll = () => setScrolled(window.scrollY > 150);
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
-  }, []);
+  }, [solid]);
 
   useEffect(() => {
     const onResize = () => setMenuOpen(false);
@@ -30,10 +41,13 @@ function Header() {
   const burgerColor = menuOpen ? "bg-gray-950" : "bg-white";
 
   const handleScroll = (id: string) => {
-    const element = document.getElementById(id.toLowerCase());
+    const targetId = id.toLowerCase();
+    const element = document.getElementById(targetId);
     if (element) {
       element.scrollIntoView({ behavior: "smooth", block: "start" });
       setMenuOpen(false);
+    } else {
+      window.location.href = `/#${targetId}`;
     }
   };
 
@@ -41,7 +55,7 @@ function Header() {
     <>
       <header
         className={`fixed top-0 w-full z-40 transition-all duration-400 h-20 ${
-          scrolled
+          isSolid
             ? "bg-[#ae7b46] shadow-md"
             : "bg-linear-to-b from-neutral-900/70 to-transparent"
         }`}
@@ -51,10 +65,13 @@ function Header() {
             onClick={() => handleScroll("hero")}
             className="flex flex-col leading-tight cursor-pointer"
           >
-            <img
-              src="fixright-handyman-nashville.png"
+            <Image
+              src="/fixright-handyman-nashville.png"
               alt="FixRight Handyman Services Nashville"
-              className="h-18"
+              width={180}
+              height={72}
+              priority
+              className="h-18 w-auto"
             />
           </button>
 
@@ -88,13 +105,26 @@ function Header() {
           </nav>
 
           <a
-            href="tel:+14706297525"
+            href={PHONE_HREF}
+            onClick={() => gtmEvent("phone_click", { location: "header" })}
             className="hidden lg:flex items-center px-4 py-1 border transition border-white text-white bg-black/20 hover:bg-black hover:border-black hover:text-white duration-400"
           >
-            +1 470 629 7525
+            {PHONE_DISPLAY}
           </a>
         </div>
       </header>
+
+      <a
+        href={PHONE_HREF}
+        onClick={() => gtmEvent("phone_click", { location: "header-mobile" })}
+        aria-label="Call FixRight"
+        className={`fixed top-4 right-16 w-10 h-10 flex items-center justify-center z-50 lg:hidden transition-colors duration-300 ${
+          menuOpen ? "text-gray-950" : "text-white"
+        }`}
+      >
+        <Phone className="w-5 h-5" aria-hidden="true" />
+      </a>
+
       <button
         onClick={() => setMenuOpen(!menuOpen)}
         className="fixed top-4 right-4 w-10 h-10 flex items-center justify-center z-50 lg:hidden cursor-pointer"
@@ -171,10 +201,11 @@ function Header() {
           </div>
 
           <a
-            href="tel:+14706297525"
+            href={PHONE_HREF}
+            onClick={() => gtmEvent("phone_click", { location: "burger-menu" })}
             className="mt-auto border py-2 flex justify-center border-black text-black  hover:bg-black hover:border-black hover:text-white duration-400"
           >
-            +1 470 629 7525
+            {PHONE_DISPLAY}
           </a>
         </div>
       </aside>

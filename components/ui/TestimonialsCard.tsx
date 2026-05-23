@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 
 interface TestimonialsCardProps {
   name: string;
@@ -29,10 +30,12 @@ function TestimonialsCard({ name, text, rating, img }: TestimonialsCardProps) {
       <p className="text-gray-600 mb-6 select-none">“{text}”</p>
 
       <div className="flex items-center justify-start text-sm gap-4">
-        <img
+        <Image
           src={img}
           alt={`Avatar of ${name}`}
-          className="h-12 w-12 rounded-[50%] select-none"
+          width={48}
+          height={48}
+          className="h-12 w-12 rounded-full select-none object-cover"
         />
         <span className="font-semibold text-gray-950 select-none">{name}</span>
       </div>

@@ -14,6 +14,7 @@ import {
   CarouselPrevious,
 } from "@/components/ui/carousel";
 import { useState } from "react";
+import Image from "next/image";
 
 interface OurWorksCardProps {
   images: string[];
@@ -23,12 +24,13 @@ function OurWorksCard({ images }: OurWorksCardProps) {
   const [open, setOpen] = useState(false);
   return (
     <div>
-      <div className="w-full h-96 overflow-hidden">
-        <img
+      <div className="relative w-full h-96 overflow-hidden">
+        <Image
           src={images[images.length - 1]}
-          loading="lazy"
-          alt={`Handyman work preview in Nashville, TN`}
-          className="w-full h-full max-w-125 max-h-100 object-cover"
+          alt="Handyman work preview in Nashville, TN"
+          fill
+          sizes="(min-width: 1024px) 33vw, (min-width: 768px) 50vw, 100vw"
+          className="object-cover"
         />
       </div>
       <div className="flex justify-end items-center mt-2">
@@ -41,7 +43,7 @@ function OurWorksCard({ images }: OurWorksCardProps) {
           </DialogTrigger>
 
           {open && (
-            <DialogContent className="p-0 border-none max-w-5xl">
+            <DialogContent className="p-0 border-none shadow-none bg-transparent max-w-5xl">
               <VisuallyHidden>
                 <DialogTitle></DialogTitle>
               </VisuallyHidden>
@@ -49,11 +51,13 @@ function OurWorksCard({ images }: OurWorksCardProps) {
                 <CarouselContent className="h-full">
                   {images.map((img, index) => (
                     <CarouselItem key={index} className="h-full">
-                      <div className="h-full w-full flex items-center justify-center">
-                        <img
+                      <div className="relative h-[70vh] w-full flex items-center justify-center">
+                        <Image
                           src={img}
                           alt={`Handyman work example ${index + 1} in Nashville, TN`}
-                          className="max-h-full max-w-full object-contain"
+                          fill
+                          sizes="(min-width: 1024px) 80vw, 100vw"
+                          className="object-contain"
                         />
                       </div>
                     </CarouselItem>

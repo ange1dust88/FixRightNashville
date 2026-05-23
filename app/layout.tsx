@@ -72,6 +72,47 @@ export default function RootLayout({
           name="google-site-verification"
           content="Ec3S6slqzc1pCMiRUxbG8bfK0LjnD7xfOfTSu5E9aaE"
         />
+        <Script
+          id="ld-localbusiness"
+          type="application/ld+json"
+          strategy="beforeInteractive"
+        >
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "HomeAndConstructionBusiness",
+            name: "FixRight Nashville",
+            image:
+              "https://www.fixrightnashville.com/og-fixright-handyman-nashville.png",
+            url: "https://www.fixrightnashville.com",
+            telephone: "+1-470-629-7525",
+            email: "fixrightnashville@gmail.com",
+            priceRange: "$$",
+            address: {
+              "@type": "PostalAddress",
+              addressLocality: "Nashville",
+              addressRegion: "TN",
+              addressCountry: "US",
+            },
+            areaServed: { "@type": "City", name: "Nashville" },
+            openingHoursSpecification: [
+              {
+                "@type": "OpeningHoursSpecification",
+                dayOfWeek: [
+                  "Monday",
+                  "Tuesday",
+                  "Wednesday",
+                  "Thursday",
+                  "Friday",
+                  "Saturday",
+                  "Sunday",
+                ],
+                opens: "08:00",
+                closes: "18:00",
+              },
+            ],
+            sameAs: ["https://www.instagram.com/__fixrightnashville__"],
+          })}
+        </Script>
         {GTM_ID && (
           <Script id="gtm-script" strategy="afterInteractive">
             {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
