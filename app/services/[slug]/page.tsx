@@ -178,7 +178,7 @@ export default async function ServicePage({
         </section>
 
         {/* CTA Section */}
-        <section className="bg-[#ae7b46] py-22">
+        <section className="bg-[#161615] py-22">
           <div className="container mx-auto px-8 lg:px-16 text-center">
               <RevealOnScroll>
                 <h2 className="uppercase text-white text-4xl font-semibold mb-6">
@@ -186,21 +186,23 @@ export default async function ServicePage({
                 </h2>
               </RevealOnScroll>
               <RevealOnScroll delay={0.2}>
-                <p className="text-white/90 text-lg leading-relaxed mb-10">
-                  Contact us today for a free quote on{" "}
+                <p className="text-white/80 text-lg leading-relaxed mb-10">
+                  Contact us today for a free quote on your{" "}
                   <span className="font-semibold">
-                    {service.title.split(" | ")[0].toLowerCase()}
+                    {service.title.split(" | ")[0].split(" in ")[0].toLowerCase()}
                   </span>
-                  .
+                  {" "}project.
                 </p>
               </RevealOnScroll>
               <RevealOnScroll delay={0.3}>
-                <Link
-                  href="/#contact"
-                  className="flex justify-center text-base px-4 py-2 md:py-2 lg:px-6 lg:py-3 lg:text-lg transition mx-auto mt-10 shadow uppercase bg-white hover:bg-black hover:text-white duration-400 text-gray-950 cursor-pointer"
-                >
-                  Get a Free Quote
-                </Link>
+                <div className="flex justify-center mt-10">
+                  <Link
+                    href="/#contact"
+                    className="inline-block px-8 py-3 text-lg uppercase font-medium border border-white text-white hover:bg-white hover:text-black transition duration-400"
+                  >
+                    Get a Free Quote
+                  </Link>
+                </div>
               </RevealOnScroll>
           </div>
         </section>
