@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useState, useEffect } from "react";
 
 const NAV_ITEMS = ["Services", "Portfolio", "Reviews", "FAQ", "Contact"];
@@ -49,12 +50,13 @@ function Header() {
         <div className="lg:container mx-auto px-6 py-1 flex items-center justify-between relative">
           <button
             onClick={() => handleScroll("hero")}
-            className="flex flex-col leading-tight cursor-pointer"
+            className="flex flex-col leading-tight cursor-pointer relative h-18 w-32"
           >
-            <img
-              src="fixright-handyman-nashville.png"
+            <Image
+              src="/fixright-handyman-nashville.png"
               alt="FixRight Handyman Services Nashville"
-              className="h-18"
+              fill
+              className="object-contain"
             />
           </button>
 

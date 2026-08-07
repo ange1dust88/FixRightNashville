@@ -1,9 +1,13 @@
+import Image from "next/image";
+import Link from "next/link";
+
 interface ServiceCardTypes {
   title: string;
   iconPath: any;
   items: any;
   imageSrc: string;
   alt: string;
+  href?: string;
 }
 
 function ServiceCard({
@@ -12,13 +16,20 @@ function ServiceCard({
   items,
   imageSrc,
   alt,
+  href,
 }: ServiceCardTypes) {
-  return (
-    <div className="group relative overflow-hidden bg-white pt-20 pb-8 px-8 justify-between flex flex-col  items-start transition-shadow duration-400 shadow-xs">
+  const cardContent = (
+    <div className="group relative overflow-hidden bg-white pt-20 pb-8 px-8 justify-between flex flex-col items-start transition-shadow duration-400 shadow-xs hover:shadow-md">
       <div className="absolute inset-0 w-full h-full object-cover -left-full group-hover:left-0 transition-all duration-400">
-        <div className="absolute bg-linear-to-t from-neutral-900/90 to-transparent h-full w-full "></div>
-        <div className="absolute bg-neutral-900 opacity-40 h-full w-full"></div>
-        <img src={imageSrc} alt={alt} className="w-full h-full object-cover" />
+        <div className="absolute bg-linear-to-t from-neutral-900/90 to-transparent h-full w-full z-10"></div>
+        <div className="absolute bg-neutral-900 opacity-40 h-full w-full z-10"></div>
+        <Image
+          src={imageSrc.startsWith("/") ? imageSrc : `/${imageSrc}`}
+          alt={alt}
+          fill
+          className="object-cover"
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+        />
       </div>
       <svg
         aria-hidden="true"
@@ -44,6 +55,16 @@ function ServiceCard({
       </div>
     </div>
   );
+
+  if (href) {
+    return (
+      <Link href={href} className="block h-full">
+        {cardContent}
+      </Link>
+    );
+  }
+
+  return cardContent;
 }
 
 export default ServiceCard;

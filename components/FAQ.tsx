@@ -45,7 +45,7 @@ function FAQ() {
               <AccordionContent className="text-base text-gray-600">
                 We handle a wide range of handyman services including drywall
                 repair, painting, furniture assembly, TV mounting, door and
-                window repairs, and general home maintenance.
+                window repairs, custom wall printing, and general home maintenance.
               </AccordionContent>
             </AccordionItem>
             <AccordionItem value="area" className="border-gray-400">

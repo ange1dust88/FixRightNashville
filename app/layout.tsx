@@ -16,10 +16,13 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const SITE_URL = "https://fixrightnashville.com";
+
 export const metadata: Metadata = {
+  metadataBase: new URL(SITE_URL),
   title: "FixRight | Handyman Services in Nashville, TN",
   description:
-    "FixRight provides professional handyman services in Nashville, TN. We specialize in home repairs, drywall, door installation, small renovations, and general maintenance. Fast, reliable, and affordable service.",
+    "FixRight provides professional handyman services in Nashville, TN. We specialize in home repairs, drywall, door installation, custom wall printing, and general maintenance. Fast, reliable, and affordable service.",
 
   keywords: [
     "Handyman Nashville",
@@ -27,6 +30,8 @@ export const metadata: Metadata = {
     "Home Repair Nashville",
     "Drywall Repair Nashville",
     "Door Installation Nashville",
+    "Custom Wall Printing Nashville",
+    "Wall Graphics Nashville",
     "Small Home Repairs Nashville",
     "Local Handyman Nashville",
     "FixRight Nashville",
@@ -35,14 +40,14 @@ export const metadata: Metadata = {
   openGraph: {
     title: "FixRight | Handyman Services in Nashville, TN",
     description:
-      "Professional handyman services in Nashville. Reliable home repairs, drywall, doors, and general maintenance.",
-    url: "https://www.fixrightnashville.com/",
+      "Professional handyman services in Nashville. Home repairs, drywall, doors, custom wall printing, and general maintenance.",
+    url: `${SITE_URL}/`,
     siteName: "FixRight",
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "https://www.fixrightnashville.com/og-fixright-handyman-nashville.png",
+        url: `${SITE_URL}/og-fixright-handyman-nashville.png`,
         width: 480,
         height: 480,
         alt: "FixRight Handyman Services in Nashville, TN",
@@ -56,7 +61,7 @@ export const metadata: Metadata = {
   },
 
   alternates: {
-    canonical: "https://www.fixrightnashville.com/",
+    canonical: `${SITE_URL}/`,
   },
 };
 
@@ -72,6 +77,82 @@ export default function RootLayout({
           name="google-site-verification"
           content="Ec3S6slqzc1pCMiRUxbG8bfK0LjnD7xfOfTSu5E9aaE"
         />
+        <Script id="local-business-schema" type="application/ld+json" strategy="afterInteractive">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "LocalBusiness",
+            "@id": `${SITE_URL}/#business`,
+            name: "FixRight",
+            description:
+              "Professional handyman services in Nashville, TN specializing in home repairs, drywall, door installation, and general maintenance.",
+            url: SITE_URL,
+            telephone: "",
+            areaServed: {
+              "@type": "City",
+              name: "Nashville",
+              "@id": "https://en.wikipedia.org/wiki/Nashville,_Tennessee",
+            },
+            image: `${SITE_URL}/fixright-handyman-nashville.png`,
+            serviceArea: {
+              "@type": "City",
+              name: "Nashville, TN",
+            },
+            priceRange: "$",
+            aggregateRating: {
+              "@type": "AggregateRating",
+              ratingValue: "4.8",
+              reviewCount: "11",
+            },
+          })}
+        </Script>
+        <Script id="faq-schema" type="application/ld+json" strategy="afterInteractive">
+          {JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: [
+              {
+                "@type": "Question",
+                name: "What areas do you serve?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "We serve the Nashville, Tennessee area.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Do you offer emergency services?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "We handle a wide range of handyman services including drywall repair, painting, furniture assembly, TV mounting, door and window repairs, and outdoor maintenance.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "What if I'm not satisfied with the work?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Your satisfaction is our priority. We work closely with you to ensure all work meets your expectations.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "How do you handle scheduling?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "You can request a free quote through our website form, and we'll get back to you shortly to schedule your service.",
+                },
+              },
+              {
+                "@type": "Question",
+                name: "Are you insured?",
+                acceptedAnswer: {
+                  "@type": "Answer",
+                  text: "Yes, we maintain proper insurance coverage for all our work.",
+                },
+              },
+            ],
+          })}
+        </Script>
         {GTM_ID && (
           <Script id="gtm-script" strategy="afterInteractive">
             {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

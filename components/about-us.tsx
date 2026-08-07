@@ -1,3 +1,4 @@
+import Image from "next/image";
 import RevealOnScroll from "./ui/RevealOnScroll";
 
 function AboutUs() {
@@ -22,11 +23,15 @@ function AboutUs() {
                 is done right.
               </p>
             </div>
-            <img
-              src="about-us1.jpg"
-              className="w-full max-h-96 object-cover justify-self-end"
-              alt="Professional handyman repairing a home in Nashville, TN"
-            />
+            <div className="relative w-full h-96 justify-self-end">
+              <Image
+                src="/about-us1.jpg"
+                alt="Professional handyman repairing a home in Nashville, TN"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 50vw"
+              />
+            </div>
           </div>
         </RevealOnScroll>
 
@@ -42,12 +47,15 @@ function AboutUs() {
               </p>
             </div>
 
-            <img
-              src="about-us2.jpg"
-              className="w-full max-h-96 object-cover justify-self-end 
-               order-2 md:order-1"
-              alt="Handyman performing apartment repair and maintenance work"
-            />
+            <div className="relative w-full h-96 justify-self-end order-2 md:order-1">
+              <Image
+                src="/about-us2.jpg"
+                alt="Handyman performing apartment repair and maintenance work"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 50vw"
+              />
+            </div>
           </div>
         </RevealOnScroll>
 
@@ -62,11 +70,15 @@ function AboutUs() {
                 quality results — so you don’t have to worry about the job.
               </p>
             </div>
-            <img
-              src="about-us3.jpg"
-              className="w-full max-h-96 object-cover justify-self-end"
-              alt="Quality home repair and finishing work by FixRight handyman"
-            />
+            <div className="relative w-full h-96 justify-self-end">
+              <Image
+                src="/about-us3.jpg"
+                alt="Quality home repair and finishing work by FixRight handyman"
+                fill
+                className="object-cover"
+                sizes="(max-width: 768px) 100vw, 50vw"
+              />
+            </div>
           </div>
         </RevealOnScroll>
       </div>

@@ -1,8 +1,6 @@
 import { Resend } from "resend";
 import type { NextRequest } from "next/server";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
-
 const RATE_LIMIT_WINDOW_MS = 60_000;
 const RATE_LIMIT_MAX = 3;
 const recentRequests = new Map<string, number[]>();
@@ -86,6 +84,8 @@ export async function POST(req: NextRequest) {
         { status: 400 },
       );
     }
+
+    const resend = new Resend(process.env.RESEND_API_KEY);
 
     await resend.emails.send({
       from: "FixRight Nashville <noreply@resend.dev>",

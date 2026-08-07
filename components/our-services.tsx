@@ -12,7 +12,7 @@ function OurServices() {
         </RevealOnScroll>
 
         <RevealOnScroll>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             <ServiceCard
               title="Interior Repairs"
               iconPath="M277.8 8.6c-12.3-11.4-31.3-11.4-43.5 0l-224 208c-9.6 9-12.8 22.9-8 35.1S18.8 272 32 272l16 0 0 176c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-176 16 0c13.2 0 25-8.1 29.8-20.3s1.6-26.2-8-35.1l-224-208zM240 320l32 0c26.5 0 48 21.5 48 48l0 96-128 0 0-96c0-26.5 21.5-48 48-48z"
@@ -23,6 +23,7 @@ function OurServices() {
               ]}
               imageSrc="services-1.webp"
               alt="Interior repairs handyman service in Nashville, TN"
+              href="/services/interior-repairs"
             />
 
             <ServiceCard
@@ -35,6 +36,7 @@ function OurServices() {
               ]}
               imageSrc="services-2.jpg"
               alt="Installation and Assembly in Nashville, TN"
+              href="/services/installation-assembly"
             />
 
             <ServiceCard
@@ -47,6 +49,7 @@ function OurServices() {
               ]}
               imageSrc="services-3.jpg"
               alt="Doors, Windows and Hardware handyman service in Nashville, TN"
+              href="/services/doors-windows-hardware"
             />
 
             <ServiceCard
@@ -59,6 +62,20 @@ function OurServices() {
               ]}
               imageSrc="services-4.jpg"
               alt="Outdoor Maintenance in Nashville, TN"
+              href="/services/outdoor-maintenance"
+            />
+
+            <ServiceCard
+              title="Custom Wall Printing"
+              iconPath="M432 32H48C21.5 32 0 53.5 0 80v352c0 26.5 21.5 48 48 48h384c26.5 0 48-21.5 48-48V80c0-26.5-21.5-48-48-48zm-21.3 357.9l-85-127.5c-7.5-11.3-20.3-18.2-34.3-18.2s-26.8 6.9-34.3 18.2l-85 127.5c-6 9-15.4 14.3-25.5 14.3-10.1 0-19.5-5.3-25.5-14.3l-41-61.5c-4.5-6.8-11.7-10.8-19.6-10.8-7.9 0-15.1 4-19.6 10.8L20.3 368c-7.6 11.4-11.3 24.8-11.3 38.5V80c0-8.8 7.2-16 16-16h384c8.8 0 16 7.2 16 16v306.9c0-13.6-3.7-27-11.3-38.5zm-147.1-211.6c-17.6 0-32 14.4-32 32s14.4 32 32 32 32-14.4 32-32-14.4-32-32-32z"
+              items={[
+                "Custom murals and graphics",
+                "UV-printed on any surface",
+                "Long-lasting, fade-resistant",
+              ]}
+              imageSrc="/wallPainting/IMG_9194.JPG"
+              alt="Custom wall printing and graphics in Nashville, TN"
+              href="/services/custom-wall-printing"
             />
           </div>
         </RevealOnScroll>

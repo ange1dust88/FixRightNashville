@@ -9,11 +9,11 @@ export const metadata: Metadata = {
   description:
     "Thank you for contacting FixRight. Our team will get back to you shortly about your handyman service request in Nashville, TN.",
   robots: {
-    index: true,
-    follow: true,
+    index: false,
+    follow: false,
   },
   alternates: {
-    canonical: "https://www.fixrightnashville.com/thank-you",
+    canonical: "https://fixrightnashville.com/thank-you",
   },
 };
 
