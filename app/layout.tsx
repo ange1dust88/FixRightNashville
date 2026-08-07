@@ -82,14 +82,14 @@ export default function RootLayout({
           src="https://www.googletagmanager.com/gtag/js?id=AW-18126446248"
           strategy="afterInteractive"
         />
-        <Script id="google-ads-conversion" strategy="afterInteractive">
-          {`
+        <Script id="google-ads-conversion" strategy="afterInteractive" dangerouslySetInnerHTML={{
+          __html: `
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'AW-18126446248');
-          `}
-        </Script>
+          `
+        }} />
         <Script id="local-business-schema" type="application/ld+json" strategy="afterInteractive">
           {JSON.stringify({
             "@context": "https://schema.org",
