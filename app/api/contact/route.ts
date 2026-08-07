@@ -52,7 +52,14 @@ export async function POST(req: NextRequest) {
       );
     }
 
-    const body = (await req.json()) as ContactPayload;
+    const fd = await req.formData();
+    const body: ContactPayload = {
+      name: fd.get("name"),
+      email: fd.get("email"),
+      phone: fd.get("phone"),
+      message: fd.get("message"),
+      website: fd.get("website"),
+    };
 
     if (typeof body.website === "string" && body.website.length > 0) {
       return Response.json({ success: true, lead: false });
