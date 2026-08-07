@@ -77,6 +77,19 @@ export default function RootLayout({
           name="google-site-verification"
           content="Ec3S6slqzc1pCMiRUxbG8bfK0LjnD7xfOfTSu5E9aaE"
         />
+        <Script
+          async
+          src="https://www.googletagmanager.com/gtag/js?id=AW-18126446248"
+          strategy="afterInteractive"
+        />
+        <Script id="google-ads-conversion" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'AW-18126446248');
+          `}
+        </Script>
         <Script id="local-business-schema" type="application/ld+json" strategy="afterInteractive">
           {JSON.stringify({
             "@context": "https://schema.org",
