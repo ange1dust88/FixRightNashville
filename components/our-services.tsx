@@ -21,7 +21,7 @@ function OurServices() {
                 "Flooring repairs",
                 "General home repairs",
               ]}
-              imageSrc="services-1.webp"
+              imageSrc="/services-1.webp"
               alt="Interior repairs handyman service in Nashville, TN"
               href="/services/interior-repairs"
             />
@@ -34,7 +34,7 @@ function OurServices() {
                 "Shelving and storage installation",
                 "TV mounting",
               ]}
-              imageSrc="services-2.jpg"
+              imageSrc="/services-2.jpg"
               alt="Installation and Assembly in Nashville, TN"
               href="/services/installation-assembly"
             />
@@ -47,7 +47,7 @@ function OurServices() {
                 "Lock and handle replacement",
                 "Hinge repair and replacement",
               ]}
-              imageSrc="services-3.jpg"
+              imageSrc="/services-3.jpg"
               alt="Doors, Windows and Hardware handyman service in Nashville, TN"
               href="/services/doors-windows-hardware"
             />
@@ -60,7 +60,7 @@ function OurServices() {
                 "Fence repair and maintenance",
                 "Gate adjustment and repair",
               ]}
-              imageSrc="services-4.jpg"
+              imageSrc="/services-4.jpg"
               alt="Outdoor Maintenance in Nashville, TN"
               href="/services/outdoor-maintenance"
             />
