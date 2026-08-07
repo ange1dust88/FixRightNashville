@@ -13,7 +13,7 @@ export const metadata: Metadata = {
 export default function PrivacyPage() {
   return (
     <div className="bg-[#f6f1eb] font-sans">
-      <Header solid />
+      <Header />
       <main>
         <section className="pt-32 pb-22 container mx-auto px-8 lg:px-16">
           <div>
