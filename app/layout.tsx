@@ -90,90 +90,104 @@ export default function RootLayout({
             gtag('config', 'AW-18126446248');
           `
         }} />
-        <Script id="local-business-schema" type="application/ld+json" strategy="afterInteractive">
-          {JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "LocalBusiness",
-            "@id": `${SITE_URL}/#business`,
-            name: "FixRight",
-            description:
-              "Professional handyman services in Nashville, TN specializing in home repairs, drywall, door installation, and general maintenance.",
-            url: SITE_URL,
-            telephone: "",
-            areaServed: {
-              "@type": "City",
-              name: "Nashville",
-              "@id": "https://en.wikipedia.org/wiki/Nashville,_Tennessee",
-            },
-            image: `${SITE_URL}/fixright-handyman-nashville.png`,
-            serviceArea: {
-              "@type": "City",
-              name: "Nashville, TN",
-            },
-            priceRange: "$",
-            aggregateRating: {
-              "@type": "AggregateRating",
-              ratingValue: "4.8",
-              reviewCount: "11",
-            },
-          })}
-        </Script>
-        <Script id="faq-schema" type="application/ld+json" strategy="afterInteractive">
-          {JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "FAQPage",
-            mainEntity: [
-              {
-                "@type": "Question",
-                name: "What areas do you serve?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "We serve the Nashville, Tennessee area.",
-                },
+        <Script
+          id="local-business-schema"
+          type="application/ld+json"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "LocalBusiness",
+              "@id": `${SITE_URL}/#business`,
+              name: "FixRight",
+              description:
+                "Professional handyman services in Nashville, TN specializing in home repairs, drywall, door installation, and general maintenance.",
+              url: SITE_URL,
+              telephone: "",
+              areaServed: {
+                "@type": "City",
+                name: "Nashville",
+                "@id": "https://en.wikipedia.org/wiki/Nashville,_Tennessee",
               },
-              {
-                "@type": "Question",
-                name: "Do you offer emergency services?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "We handle a wide range of handyman services including drywall repair, painting, furniture assembly, TV mounting, door and window repairs, and outdoor maintenance.",
-                },
+              image: `${SITE_URL}/fixright-handyman-nashville.png`,
+              serviceArea: {
+                "@type": "City",
+                name: "Nashville, TN",
               },
-              {
-                "@type": "Question",
-                name: "What if I'm not satisfied with the work?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Your satisfaction is our priority. We work closely with you to ensure all work meets your expectations.",
-                },
+              priceRange: "$",
+              aggregateRating: {
+                "@type": "AggregateRating",
+                ratingValue: "4.8",
+                reviewCount: "11",
               },
-              {
-                "@type": "Question",
-                name: "How do you handle scheduling?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "You can request a free quote through our website form, and we'll get back to you shortly to schedule your service.",
+            })
+          }}
+        />
+        <Script
+          id="faq-schema"
+          type="application/ld+json"
+          strategy="afterInteractive"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "FAQPage",
+              mainEntity: [
+                {
+                  "@type": "Question",
+                  name: "What areas do you serve?",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "We serve the Nashville, Tennessee area.",
+                  },
                 },
-              },
-              {
-                "@type": "Question",
-                name: "Are you insured?",
-                acceptedAnswer: {
-                  "@type": "Answer",
-                  text: "Yes, we maintain proper insurance coverage for all our work.",
+                {
+                  "@type": "Question",
+                  name: "Do you offer emergency services?",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "We handle a wide range of handyman services including drywall repair, painting, furniture assembly, TV mounting, door and window repairs, and outdoor maintenance.",
+                  },
                 },
-              },
-            ],
-          })}
-        </Script>
+                {
+                  "@type": "Question",
+                  name: "What if I'm not satisfied with the work?",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "Your satisfaction is our priority. We work closely with you to ensure all work meets your expectations.",
+                  },
+                },
+                {
+                  "@type": "Question",
+                  name: "How do you handle scheduling?",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "You can request a free quote through our website form, and we'll get back to you shortly to schedule your service.",
+                  },
+                },
+                {
+                  "@type": "Question",
+                  name: "Are you insured?",
+                  acceptedAnswer: {
+                    "@type": "Answer",
+                    text: "Yes, we maintain proper insurance coverage for all our work.",
+                  },
+                },
+              ],
+            })
+          }}
+        />
         {GTM_ID && (
-          <Script id="gtm-script" strategy="afterInteractive">
-            {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+          <Script
+            id="gtm-script"
+            strategy="afterInteractive"
+            dangerouslySetInnerHTML={{
+              __html: `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
 new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
 j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','${GTM_ID}');`}
-          </Script>
+})(window,document,'script','dataLayer','${GTM_ID}');`
+            }}
+          />
         )}
       </head>
       <body
