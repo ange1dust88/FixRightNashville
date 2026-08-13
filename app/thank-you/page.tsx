@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Script from "next/script";
 import Header from "@/components/header";
 import Footer from "@/components/Footer";
 import AnimationAppear from "@/components/ui/Animation";
@@ -20,6 +21,17 @@ export const metadata: Metadata = {
 export default function ThankYou() {
   return (
     <div className="bg-[#f6f1eb] font-sans">
+      <Script
+        id="conversion-tracking"
+        strategy="afterInteractive"
+        dangerouslySetInnerHTML={{
+          __html: `
+            gtag('event', 'conversion', {
+              'send_to': 'AW-18126446248/ZZxoCL7f28EcEKi9rsND'
+            });
+          `
+        }}
+      />
       <Header />
       <main>
         <section className="min-h-screen flex justify-center items-center bg-[#ae7b46] px-6 py-32">
