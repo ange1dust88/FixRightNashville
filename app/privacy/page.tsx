@@ -138,10 +138,10 @@ export default function PrivacyPage() {
                   </a>{" "}
                   or call{" "}
                   <a
-                    href="tel:+14706297525"
+                    href="tel:+16152439032"
                     className="underline text-gray-950 hover:text-black"
                   >
-                    +1 470 629 7525
+                    +1 (615) 243-9032
                   </a>
                   .
                 </p>

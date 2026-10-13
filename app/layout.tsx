@@ -103,7 +103,7 @@ export default function RootLayout({
               description:
                 "Professional handyman services in Nashville, TN specializing in home repairs, drywall, door installation, and general maintenance.",
               url: SITE_URL,
-              telephone: "",
+              telephone: "+1-615-243-9032",
               areaServed: {
                 "@type": "City",
                 name: "Nashville",

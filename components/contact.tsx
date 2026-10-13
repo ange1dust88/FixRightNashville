@@ -24,13 +24,13 @@ function Contact() {
               We typically respond within 1 hour during business hours
               (Mon&ndash;Sun, 8AM&ndash;6PM). Prefer to talk? Call us at{" "}
               <a
-                href="tel:+14706297525"
+                href="tel:+16152439032"
                 onClick={() =>
                   gtmEvent("phone_click", { location: "contact-section" })
                 }
                 className="underline text-gray-800 hover:text-black"
               >
-                +1 470 629 7525
+                +1 (615) 243-9032
               </a>
               .
             </p>

@@ -90,10 +90,10 @@ function Header() {
           </nav>
 
           <a
-            href="tel:+14706297525"
+            href="tel:+16152439032"
             className="hidden lg:flex items-center px-4 py-1 border transition border-white text-white bg-black/20 hover:bg-black hover:border-black hover:text-white duration-400"
           >
-            +1 470 629 7525
+            +1 (615) 243-9032
           </a>
         </div>
       </header>
@@ -173,10 +173,10 @@ function Header() {
           </div>
 
           <a
-            href="tel:+14706297525"
+            href="tel:+16152439032"
             className="mt-auto border py-2 flex justify-center border-black text-black  hover:bg-black hover:border-black hover:text-white duration-400"
           >
-            +1 470 629 7525
+            +1 (615) 243-9032
           </a>
         </div>
       </aside>

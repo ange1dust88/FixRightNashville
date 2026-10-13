@@ -20,13 +20,13 @@ function Footer() {
               <div className="flex flex-col">
                 <span className="font-semibold text-gray-300">Phone</span>{" "}
                 <a
-                  href="tel:+14706297525"
+                  href="tel:+16152439032"
                   onClick={() =>
                     gtmEvent("phone_click", { location: "footer" })
                   }
                   className="hover:text-gray-300/70 transition duration-400"
                 >
-                  +1 470 629 7525
+                  +1 (615) 243-9032
                 </a>
               </div>
               <div className="flex flex-col">
