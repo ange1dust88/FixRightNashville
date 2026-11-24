@@ -2,12 +2,14 @@
 
 import Image from "next/image";
 import { useState, useEffect } from "react";
+import { useRouter } from "next/navigation";
 
 const NAV_ITEMS = ["Services", "Portfolio", "Reviews", "FAQ", "Contact"];
 
 function Header() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const router = useRouter();
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 150);
@@ -30,12 +32,16 @@ function Header() {
 
   const burgerColor = menuOpen ? "bg-gray-950" : "bg-white";
 
+  // Sections only exist on the landing page; elsewhere, navigate home to the section.
   const handleScroll = (id: string) => {
-    const element = document.getElementById(id.toLowerCase());
+    const sectionId = id.toLowerCase();
+    setMenuOpen(false);
+    const element = document.getElementById(sectionId);
     if (element) {
       element.scrollIntoView({ behavior: "smooth", block: "start" });
-      setMenuOpen(false);
+      return;
     }
+    router.push(sectionId === "hero" ? "/" : `/#${sectionId}`);
   };
 
   return (

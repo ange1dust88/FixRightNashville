@@ -36,6 +36,12 @@ function OurWorks() {
           <CarouselContent className="-ml-4">
             <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
               <OurWorksCard
+                images={["/fireplay/IMG_9906.jpg", "/fireplay/IMG_9907.jpg"]}
+              />
+            </CarouselItem>
+
+            <CarouselItem className="pl-4 md:basis-1/2 lg:basis-1/3 ">
+              <OurWorksCard
                 images={[
                   "/ourWorks/work1/work1_1.jpg",
                   "/ourWorks/work1/work1_2.jpg",

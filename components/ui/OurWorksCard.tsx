@@ -43,15 +43,15 @@ function OurWorksCard({ images }: OurWorksCardProps) {
           </DialogTrigger>
 
           {open && (
-            <DialogContent className="p-0 border-none max-w-5xl">
+            <DialogContent className="p-0 border-none bg-black text-white sm:max-w-5xl">
               <VisuallyHidden>
                 <DialogTitle></DialogTitle>
               </VisuallyHidden>
               <Carousel className="w-full" opts={{ loop: true }}>
-                <CarouselContent className="h-full">
+                <CarouselContent>
                   {images.map((img, index) => (
-                    <CarouselItem key={index} className="h-full">
-                      <div className="h-full w-full flex items-center justify-center relative">
+                    <CarouselItem key={index}>
+                      <div className="relative h-[80vh] w-full">
                         <Image
                           src={img.startsWith("/") ? img : `/${img}`}
                           alt={`Handyman work example ${index + 1} in Nashville, TN`}
