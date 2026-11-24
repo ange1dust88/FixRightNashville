@@ -8,6 +8,7 @@ export interface Service {
   imageSrc: string;
   alt: string;
   relatedServices: string[];
+  gallery?: string[];
 }
 
 export const SERVICES: Service[] = [
@@ -377,140 +378,113 @@ We understand Nashville weather and how it affects outdoor structures. We know w
     `,
   },
   {
-    slug: "custom-wall-printing",
-    title: "Custom Wall Printing & Graphics in Nashville, TN | FixRight",
+    slug: "fireplace-chimney-services",
+    title: "Fireplace & Chimney Services in Nashville, TN | FixRight",
     metaDescription:
-      "Custom wall printing and UV graphics in Nashville. High-resolution murals, logos, and custom art printed directly on walls. Transform your space with FixRight.",
-    shortDescription: "Custom murals and graphics, UV-printed on any surface, long-lasting, fade-resistant",
+      "Fireplace installation, remodeling, stonework, chimney repair and cleaning, gas and outdoor fireplaces in Nashville, TN. Quality craftsmanship from FixRight.",
+    shortDescription:
+      "Fireplace installation and remodeling, stonework and chimney repair, gas and outdoor fireplaces",
     keywords: [
-      "custom wall printing Nashville",
-      "wall graphics Nashville",
-      "wall murals Nashville",
-      "UV wall printing",
-      "custom wall art",
-      "wall printing service",
-      "business graphics printing",
+      "fireplace installation Nashville",
+      "fireplace remodeling Nashville",
+      "chimney repair Nashville",
+      "chimney cleaning Nashville",
+      "gas fireplace repair Nashville",
+      "outdoor fireplace Nashville",
+      "stone fireplace Nashville",
     ],
-    imageSrc: "/wallPainting/IMG_9194.JPG",
-    alt: "Custom wall printing graphics and murals in Nashville",
-    relatedServices: ["interior-repairs", "installation-assembly"],
+    imageSrc: "/fireplay/IMG_9906.jpg",
+    alt: "Gas fireplace with marble surround and wood mantel installed in a Nashville home",
+    relatedServices: ["interior-repairs", "outdoor-maintenance"],
+    gallery: [
+      "/fireplay/IMG_9903.PNG",
+      "/fireplay/IMG_9907.jpg",
+      "/fireplay/IMG_9902.PNG",
+      "/fireplay/IMG_9904.PNG",
+      "/fireplay/IMG_9905.PNG",
+      "/fireplay/IMG_9909.PNG",
+    ],
     content: `
-# Custom Wall Printing & Graphics Service in Nashville
+# Fireplace & Chimney Services in Nashville
 
-Imagine transforming a plain wall into a stunning mural, a family photo gallery, or a custom piece of art — all printed directly onto your wall. Custom wall printing brings your vision to life with vibrant, high-resolution graphics that are durable and fade-resistant. Unlike traditional wallpaper, decals, or paint, custom wall printing offers unlimited design possibilities and professional results. At FixRight, we bring your ideas to life with advanced UV printing technology.
+From custom fireplace installations to complete chimney restoration, we bring warmth, quality, and craftsmanship to every project. FixRight provides professional fireplace installation, repair, and masonry throughout Nashville and surrounding areas — complete fireplace solutions, from the first stone to the final finish.
 
-## What is Custom Wall Printing?
+## Fireplace Installation & Remodeling
 
-Custom wall printing uses advanced UV printing technology to print high-resolution graphics directly onto your wall surface. Whether it's drywall, brick, concrete, wood, glass, tile, or metal, we can print custom murals, photographs, logos, artwork, or designs. The result is vibrant, sharp, and built to last.
+- New fireplace installation and construction
+- Fireplace remodeling and renovations
+- Wood, gas, and electric fireplace conversions
+- Fireplace inserts and replacements
+- Custom mantels, hearths, and surrounds
 
-The process:
-1. You provide your design, photo, or vision
-2. We prepare the wall surface and set up the printing system
-3. We print the design directly onto your wall in high resolution
-4. The UV-printed image is durable, fade-resistant, and built to last years
+## Stonework & Masonry
 
-## What Can You Print?
+- Natural and manufactured stone installation
+- Brick and stone fireplaces
+- Stone veneer and stacked stone
+- Masonry restoration and repairs
+- Custom stone mantels and hearths
 
-The possibilities are virtually unlimited:
+## Chimney Repair & Restoration
 
-**Home & Personal**
-- Custom family photo murals
-- Children's room designs (themes, characters, educational graphics)
-- Accent wall art (abstract, landscapes, textures)
-- Personalized wall quotes or art
-- Photo galleries and memory walls
+- Chimney repairs and rebuilding
+- Chimney caps, crowns, and chase covers
+- Flashing and leak prevention
+- Chimney liners and flue repairs
+- Waterproofing and masonry restoration
 
-**Business & Commercial**
-- Company logos and branding
-- Office accent walls
-- Retail displays
-- Restaurant and café graphics
-- Wayfinding and directional signage
-- Event and promotional graphics
+## Chimney Cleaning & Inspection
 
-**Hospitality & Property**
-- Hotel room murals
-- Airbnb property branding
-- Restaurant and bar graphics
-- Event venue designs
-- Branded spaces and feature walls
+- Professional chimney sweeping
+- Creosote and soot removal
+- Firebox and smoke chamber cleaning
+- Chimney inspections
+- Routine maintenance and debris removal
 
-## Why Custom Wall Printing Beats Alternatives
+## Gas Fireplace Installation & Repair
 
-**vs. Traditional Wallpaper:** Wallpaper peels, fades, and requires removal. Wall printing lasts longer, won't peel, and can be updated by printing over it.
+- Gas fireplace installation and conversions
+- Gas logs and burner replacement
+- Pilot light and ignition repairs
+- Gas valves and fireplace components
+- Troubleshooting and maintenance
 
-**vs. Decals:** Decals are limited in size and detail. Wall printing can cover entire walls and includes fine detail, gradients, and photographic quality.
+## Outdoor Fireplaces & Fire Pits
 
-**vs. Hand-Painted Murals:** Hand painting takes days and requires artistic skill. Wall printing is consistent, faster, and can reproduce any image perfectly.
+- Custom outdoor fireplaces
+- Stone and masonry fire pits
+- Outdoor gas fireplaces
+- Patio fire features
+- Outdoor fireplace repairs
 
-**vs. Regular Paint:** Paint offers one color. Wall printing offers unlimited colors, photos, gradients, and designs on any wall.
+## Fireplace Demolition & Reconstruction
 
-## The Technology
+- Fireplace and chimney demolition
+- Brick and stone removal
+- Fireplace rebuilding
+- Structural restoration
+- Debris removal and cleanup
 
-Our UV printing system uses UV-cured inks that bond directly to the wall surface. The inks are:
-- **Fade-resistant:** Built to withstand Nashville's sun and humidity
-- **Durable:** Won't peel or flake off
-- **Vibrant:** Sharp detail and rich colors
-- **Versatile:** Works on drywall, brick, concrete, wood, tile, glass, metal, and more
+## Our Manufacturer Partners
 
-The result is a professional, gallery-quality finish that looks intentional and custom — because it is.
+We work with established fireplace manufacturers, offering access to quality products, replacement parts, and installation solutions:
 
-## Our Process
+- Superior Fireplaces
+- Empire Comfort Systems
+- Peterson Real Fyre
+- Grand Canyon Gas Logs
+- Mason
 
-**Consultation** — We discuss your vision, the space, design ideas, and your budget.
+## Why Choose FixRight Nashville
 
-**Design Preparation** — You provide artwork, photos, or ideas. We help refine the design to fit your wall perfectly.
+- Quality workmanship and attention to detail
+- Professional installation and restoration
+- Customized solutions for every project
+- Quality materials and trusted manufacturers
 
-**Surface Preparation** — We prepare the wall (clean, prime if necessary) to ensure the best print quality.
+**Built for the moments that bring you home.** Contact us today for a free quote on your fireplace or chimney project in Nashville and surrounding areas.
 
-**Printing** — We set up the printing system and print your design directly onto the wall. This typically takes a few hours depending on size.
-
-**Finishing** — Once printed, the design is immediately set and ready to enjoy.
-
-## Real Examples From Nashville
-
-A young family in Nashville wanted to turn their daughter's bedroom into an underwater-themed space. We printed a custom ocean mural with coral, fish, and sea creatures across one wall. The result is like swimming into another world — and it cost far less than hand-painted murals.
-
-A local business wanted their office to reflect their brand. We printed their logo and brand colors as a feature wall in their reception area. It's custom, professional, and makes an impression on every visitor.
-
-A restaurant owner wanted to create an Instagram-worthy space. We printed a custom mural of their local Nashville neighborhood on one wall. It's become a popular photo spot and brings customers back.
-
-## Common Questions About Wall Printing
-
-**How much does custom wall printing cost?**
-It depends on the size and complexity of the design. A small accent wall (10x10 feet) might start around $500-800. Larger walls or complex designs cost more. We provide a free quote after discussing your vision.
-
-**How long does the printing process take?**
-A typical wall print takes 2-6 hours depending on size. We can usually complete a project in one day.
-
-**What surfaces can you print on?**
-Drywall, brick, concrete, wood, glass, tile, metal, and more. We can handle most surfaces. If there are concerns about surface preparation, we'll let you know upfront.
-
-**Can you update or change a printed design?**
-Yes. We can print over an existing design, or we can remove it (usually primer and paint to cover). Updates are straightforward.
-
-**How long does custom wall printing last?**
-UV-printed walls last for years. The inks are fade-resistant and built to withstand humidity, sun, and normal wear. In most cases, they'll outlast painted walls.
-
-**Can I print photos or personal images?**
-Absolutely. Photos, personal images, artwork — if you can provide the image, we can print it. We'll help you optimize it for best results.
-
-**What if I'm renting or need to change it later?**
-Wall printing is more permanent than wallpaper but less permanent than repainting. If you're renting, discuss with your landlord first. We can print over existing designs or cover with primer if needed.
-
-## Applications Beyond Walls
-
-Wall printing isn't just for walls. We can also print on:
-- Floors (custom entry graphics, retail displays)
-- Ceilings (ambient designs, branded spaces)
-- Exterior surfaces (building facades, covered areas)
-- Furniture and fixtures (if the surface is suitable)
-
-## Why Choose FixRight for Custom Wall Printing
-
-We have the equipment, experience, and eye for design to bring your vision to life. We're not just printing graphics — we're creating custom art for your space. Whether it's a family mural, a business branding wall, or a creative accent design, we handle the entire process from consultation to completion. We're based in Nashville, we understand the local aesthetic, and we deliver professional results that transform spaces.
-
-**Ready to transform a wall into custom art?** Contact us today. Tell us about your vision, and we'll provide a free quote and timeline. Let's create something memorable.
+Service availability may depend on project scope, applicable licensing, and local code requirements.
     `,
   },
 ];

@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: "FixRight | Handyman Services in Nashville, TN",
   description:
-    "FixRight provides professional handyman services in Nashville, TN. We specialize in home repairs, drywall, door installation, custom wall printing, and general maintenance. Fast, reliable, and affordable service.",
+    "FixRight provides professional handyman services in Nashville, TN. We specialize in home repairs, drywall, door installation, fireplace and chimney services, and general maintenance. Fast, reliable, and affordable service.",
 
   keywords: [
     "Handyman Nashville",
@@ -30,8 +30,8 @@ export const metadata: Metadata = {
     "Home Repair Nashville",
     "Drywall Repair Nashville",
     "Door Installation Nashville",
-    "Custom Wall Printing Nashville",
-    "Wall Graphics Nashville",
+    "Fireplace Installation Nashville",
+    "Chimney Repair Nashville",
     "Small Home Repairs Nashville",
     "Local Handyman Nashville",
     "FixRight Nashville",
@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "FixRight | Handyman Services in Nashville, TN",
     description:
-      "Professional handyman services in Nashville. Home repairs, drywall, doors, custom wall printing, and general maintenance.",
+      "Professional handyman services in Nashville. Home repairs, drywall, doors, fireplaces and chimneys, and general maintenance.",
     url: `${SITE_URL}/`,
     siteName: "FixRight",
     locale: "en_US",

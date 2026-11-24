@@ -1,6 +1,7 @@
 import ScrollButton from "./ui/ScrollButton";
 import AnimationAppear from "./ui/Animation";
 import Image from "next/image";
+import { ArrowDown } from "lucide-react";
 
 function Hero() {
   return (
@@ -10,6 +11,24 @@ function Hero() {
     >
       <div className="z-1 bg-gray-900 absolute h-full w-full opacity-30"></div>
       <div className="z-2">
+        <AnimationAppear>
+          <ScrollButton
+            id="services"
+            variant="promo"
+            event="promo_click"
+            eventParams={{ location: "hero", promo: "fireplace_black_friday" }}
+          >
+            <span className="bg-[#ae7b46] px-2 py-0.5 text-xs md:text-sm font-semibold uppercase tracking-wide">
+              New
+            </span>
+            <span className="uppercase font-medium">Fireplace installation</span>
+            <span className="font-semibold">Black Friday −25%</span>
+            <ArrowDown
+              aria-hidden="true"
+              className="size-4 md:size-5 animate-bounce"
+            />
+          </ScrollButton>
+        </AnimationAppear>
         <AnimationAppear>
           <h1 className="text-4xl md:text-6xl lg:text-7xl xl:text-8xl uppercase font-semibold text-center mb-2 text-shadow-2xl text-white whitespace-normal wrap-break-word">
             FixRight Handyman <br />

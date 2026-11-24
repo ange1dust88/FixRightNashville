@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Privacy Policy | FixRight Nashville",
   description:
     "Privacy Policy for FixRight Nashville handyman services. Learn how we collect, use, and protect your personal information.",
-  alternates: { canonical: "https://www.fixrightnashville.com/privacy" },
+  alternates: { canonical: "https://fixrightnashville.com/privacy" },
   robots: { index: true, follow: true },
 };
 

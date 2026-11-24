@@ -14,6 +14,20 @@ function OurServices() {
         <RevealOnScroll>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
             <ServiceCard
+              title="Fireplace & Chimney"
+              iconPath="M159.3 5.4c7.8-7.3 19.9-7.2 27.7 .1c27.6 25.9 53.5 53.8 77.7 84c11-14.4 23.5-30.1 37-42.9c7.9-7.4 20.1-7.4 28 .1c34.6 33 63.9 76.6 84.5 118c20.3 40.8 33.8 82.5 33.8 111.9C448 404.2 348.2 512 224 512C98.4 512 0 404.1 0 276.5c0-38.4 17.8-85.3 45.4-131.7C73.3 97.7 112.7 48.6 159.3 5.4zM225.7 416c25.3 0 47.7-7 68.8-21c42.1-29.4 53.4-88.2 28.1-134.4c-4.5-9-16-9.6-22.5-2l-25.2 29.3c-6.6 7.6-18.5 7.4-24.7-.5c-16.5-21-46-58.5-62.8-79.8c-6.3-8-18.3-8.1-24.7-.1c-33.8 42.5-50.8 69.3-50.8 99.4C112 375.4 162.6 416 225.7 416z"
+              items={[
+                "Fireplace installation and remodeling",
+                "Stonework, masonry and chimney repair",
+                "Gas and outdoor fireplaces",
+              ]}
+              imageSrc="/fireplay/IMG_9906.jpg"
+              alt="Fireplace and chimney services in Nashville, TN"
+              href="/services/fireplace-chimney-services"
+              badge="Black Friday −25%"
+            />
+
+            <ServiceCard
               title="Interior Repairs"
               iconPath="M277.8 8.6c-12.3-11.4-31.3-11.4-43.5 0l-224 208c-9.6 9-12.8 22.9-8 35.1S18.8 272 32 272l16 0 0 176c0 35.3 28.7 64 64 64l288 0c35.3 0 64-28.7 64-64l0-176 16 0c13.2 0 25-8.1 29.8-20.3s1.6-26.2-8-35.1l-224-208zM240 320l32 0c26.5 0 48 21.5 48 48l0 96-128 0 0-96c0-26.5 21.5-48 48-48z"
               items={[
@@ -65,18 +79,6 @@ function OurServices() {
               href="/services/outdoor-maintenance"
             />
 
-            <ServiceCard
-              title="Custom Wall Printing"
-              iconPath="M432 32H48C21.5 32 0 53.5 0 80v352c0 26.5 21.5 48 48 48h384c26.5 0 48-21.5 48-48V80c0-26.5-21.5-48-48-48zm-21.3 357.9l-85-127.5c-7.5-11.3-20.3-18.2-34.3-18.2s-26.8 6.9-34.3 18.2l-85 127.5c-6 9-15.4 14.3-25.5 14.3-10.1 0-19.5-5.3-25.5-14.3l-41-61.5c-4.5-6.8-11.7-10.8-19.6-10.8-7.9 0-15.1 4-19.6 10.8L20.3 368c-7.6 11.4-11.3 24.8-11.3 38.5V80c0-8.8 7.2-16 16-16h384c8.8 0 16 7.2 16 16v306.9c0-13.6-3.7-27-11.3-38.5zm-147.1-211.6c-17.6 0-32 14.4-32 32s14.4 32 32 32 32-14.4 32-32-14.4-32-32-32z"
-              items={[
-                "Custom murals and graphics",
-                "UV-printed on any surface",
-                "Long-lasting, fade-resistant",
-              ]}
-              imageSrc="/wallPainting/IMG_9194.JPG"
-              alt="Custom wall printing and graphics in Nashville, TN"
-              href="/services/custom-wall-printing"
-            />
           </div>
         </RevealOnScroll>
       </div>

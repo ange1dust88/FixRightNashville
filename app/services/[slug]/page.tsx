@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { getServiceBySlug, getAllServiceSlugs, SERVICES } from "@/lib/services";
 import RevealOnScroll from "@/components/ui/RevealOnScroll";
 import Header from "@/components/header";
@@ -64,26 +65,7 @@ export default async function ServicePage({
   const service = getServiceBySlug(slug);
 
   if (!service) {
-    return (
-      <div className="bg-[#f6f1eb] font-sans">
-        <Header />
-        <main className="container mx-auto px-8 lg:px-16 py-22 min-h-screen flex items-center justify-center">
-          <div className="text-center">
-            <h1 className="text-4xl font-semibold mb-4">Service Not Found</h1>
-            <p className="text-gray-600 mb-8">
-              This service page doesn't exist.
-            </p>
-            <Link
-              href="/"
-              className="inline-block border border-black text-black px-8 py-3 hover:bg-black hover:text-white transition duration-400"
-            >
-              Back to Home
-            </Link>
-          </div>
-        </main>
-        <Footer />
-      </div>
-    );
+    notFound();
   }
 
   const relatedServices = service.relatedServices
@@ -176,6 +158,32 @@ export default async function ServicePage({
             })}
           </div>
         </section>
+
+        {/* Gallery */}
+        {service.gallery && service.gallery.length > 0 && (
+          <section className="pb-22 container mx-auto px-8 lg:px-16">
+            <RevealOnScroll>
+              <h2 className="uppercase text-gray-950 text-center pb-12 text-4xl font-semibold">
+                Gallery
+              </h2>
+            </RevealOnScroll>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              {service.gallery.map((src, idx) => (
+                <RevealOnScroll key={src}>
+                  <div className="relative aspect-[4/3] overflow-hidden">
+                    <Image
+                      src={src}
+                      alt={`${service.title.split(" | ")[0]} — photo ${idx + 1}`}
+                      fill
+                      className="object-cover"
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                    />
+                  </div>
+                </RevealOnScroll>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* CTA Section */}
         <section className="bg-[#161615] py-22">

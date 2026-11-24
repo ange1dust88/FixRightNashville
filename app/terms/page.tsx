@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   title: "Terms of Service | FixRight Nashville",
   description:
     "Terms of Service governing use of the FixRight Nashville website and contact form.",
-  alternates: { canonical: "https://www.fixrightnashville.com/terms" },
+  alternates: { canonical: "https://fixrightnashville.com/terms" },
   robots: { index: true, follow: true },
 };
 

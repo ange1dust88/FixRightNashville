@@ -3,11 +3,12 @@ import Link from "next/link";
 
 interface ServiceCardTypes {
   title: string;
-  iconPath: any;
-  items: any;
+  iconPath: string;
+  items: string[];
   imageSrc: string;
   alt: string;
   href?: string;
+  badge?: string;
 }
 
 function ServiceCard({
@@ -17,6 +18,7 @@ function ServiceCard({
   imageSrc,
   alt,
   href,
+  badge,
 }: ServiceCardTypes) {
   const cardContent = (
     <div className="group relative overflow-hidden bg-white pt-20 pb-8 px-8 justify-between flex flex-col items-start transition-shadow duration-400 shadow-xs hover:shadow-md">
@@ -28,9 +30,14 @@ function ServiceCard({
           alt={alt}
           fill
           className="object-cover"
-          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
         />
       </div>
+      {badge && (
+        <span className="absolute top-4 right-4 z-20 bg-black text-white text-sm font-semibold uppercase tracking-wide px-3 py-1.5 shadow-md">
+          {badge}
+        </span>
+      )}
       <svg
         aria-hidden="true"
         xmlns="http://www.w3.org/2000/svg"
@@ -48,8 +55,8 @@ function ServiceCard({
         </h3>
 
         <ul className="text-gray-500 relative z-10 space-y-1 group-hover:text-white transition-colors duration-400 text-shadow-2xl">
-          {items.map((item: any, idx: any) => (
-            <li key={idx}>{item}</li>
+          {items.map((item) => (
+            <li key={item}>{item}</li>
           ))}
         </ul>
       </div>
