@@ -167,15 +167,17 @@ export default async function ServicePage({
                 Gallery
               </h2>
             </RevealOnScroll>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+            {/* Masonry columns keep each photo's natural aspect ratio (before/after labels stay visible) */}
+            <div className="columns-1 sm:columns-2 lg:columns-3 gap-4">
               {service.gallery.map((src, idx) => (
                 <RevealOnScroll key={src}>
-                  <div className="relative aspect-[4/3] overflow-hidden">
+                  <div className="mb-4 break-inside-avoid">
                     <Image
                       src={src}
                       alt={`${service.title.split(" | ")[0]} — photo ${idx + 1}`}
-                      fill
-                      className="object-cover"
+                      width={0}
+                      height={0}
+                      className="w-full h-auto"
                       sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                     />
                   </div>

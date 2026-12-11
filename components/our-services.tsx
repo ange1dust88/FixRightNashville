@@ -21,7 +21,7 @@ function OurServices() {
                 "Stonework, masonry and chimney repair",
                 "Gas and outdoor fireplaces",
               ]}
-              imageSrc="/fireplay/IMG_9906.jpg"
+              imageSrc="/fireplay/IMG_0056.PNG"
               alt="Fireplace and chimney services in Nashville, TN"
               href="/services/fireplace-chimney-services"
               badge="Christmas Sale −25%"

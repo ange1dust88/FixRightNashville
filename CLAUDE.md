@@ -18,7 +18,9 @@ npm run lint     # ESLint (eslint-config-next, core-web-vitals + typescript)
 
 No test runner is configured. Use npm — the repo tracks `package-lock.json` only.
 
-On Node 25 (macOS) Turbopack dev has been seen to panic at startup with `Permission denied (os error 13)` even outside any sandbox; the webpack dev server works. Not yet confirmed whether Node 22 LTS fixes it.
+On Next 16.1 + Node 25 (macOS) Turbopack dev panicked at startup with `Permission denied (os error 13)`; since the upgrade to Next 16.5 it starts fine. If it recurs, use the webpack fallback.
+
+Open the dev server as `http://localhost:3000`, not `127.0.0.1`: Next 16.5 blocks cross-origin dev resources (`/_next/hmr`) from `127.0.0.1` by default, the page then never hydrates, and every `RevealOnScroll` section stays invisible (opacity 0). Headless-browser checks must use `localhost` too.
 
 ## Stack
 
