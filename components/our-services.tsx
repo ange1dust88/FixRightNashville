@@ -24,7 +24,7 @@ function OurServices() {
               imageSrc="/fireplay/IMG_9906.jpg"
               alt="Fireplace and chimney services in Nashville, TN"
               href="/services/fireplace-chimney-services"
-              badge="Black Friday −25%"
+              badge="Christmas Sale −25%"
             />
 
             <ServiceCard
