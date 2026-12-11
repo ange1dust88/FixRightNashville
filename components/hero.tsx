@@ -16,13 +16,13 @@ function Hero() {
             id="services"
             variant="promo"
             event="promo_click"
-            eventParams={{ location: "hero", promo: "fireplace_black_friday" }}
+            eventParams={{ location: "hero", promo: "fireplace_christmas_sale" }}
           >
             <span className="bg-[#ae7b46] px-2 py-0.5 text-xs md:text-sm font-semibold uppercase tracking-wide">
               New
             </span>
             <span className="uppercase font-medium">Fireplace installation</span>
-            <span className="font-semibold">Black Friday −25%</span>
+            <span className="font-semibold">Christmas Sale −25%</span>
             <ArrowDown
               aria-hidden="true"
               className="size-4 md:size-5 animate-bounce"
