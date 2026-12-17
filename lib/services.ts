@@ -478,6 +478,8 @@ We work with established fireplace manufacturers, offering access to quality pro
 
 ## Why Choose FixRight Nashville
 
+- Licensed and insured
+- Free, upfront estimates
 - Quality workmanship and attention to detail
 - Professional installation and restoration
 - Customized solutions for every project

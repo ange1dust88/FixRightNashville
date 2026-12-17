@@ -8,6 +8,9 @@ import Header from "@/components/header";
 import Footer from "@/components/Footer";
 
 const SITE_URL = "https://fixrightnashville.com";
+const PHONE_HREF = "tel:+16152439032";
+const PHONE_DISPLAY = "(615) 243-9032";
+const TRUST_LINE = "Licensed & insured · Free estimates · Open 7 days, 8 AM – 6 PM";
 
 export async function generateStaticParams() {
   return getAllServiceSlugs().map((slug) => ({
@@ -88,6 +91,25 @@ export default async function ServicePage({
               <p className="text-center text-white/90 text-lg max-w-2xl mx-auto leading-relaxed">
                 {service.metaDescription}
               </p>
+            </RevealOnScroll>
+            <RevealOnScroll delay={0.3}>
+              <p className="text-center text-white text-sm md:text-base uppercase tracking-wide mt-6">
+                {TRUST_LINE}
+              </p>
+              <div className="flex flex-col sm:flex-row gap-4 justify-center mt-8">
+                <a
+                  href={PHONE_HREF}
+                  className="inline-block px-8 py-3 text-lg uppercase font-medium bg-white text-black hover:bg-black hover:text-white transition duration-400 text-center"
+                >
+                  Call {PHONE_DISPLAY}
+                </a>
+                <Link
+                  href="/#contact"
+                  className="inline-block px-8 py-3 text-lg uppercase font-medium border border-white text-white hover:bg-white hover:text-black transition duration-400 text-center"
+                >
+                  Get a Free Quote
+                </Link>
+              </div>
             </RevealOnScroll>
           </div>
         </section>
@@ -205,7 +227,13 @@ export default async function ServicePage({
                 </p>
               </RevealOnScroll>
               <RevealOnScroll delay={0.3}>
-                <div className="flex justify-center mt-10">
+                <div className="flex flex-col sm:flex-row gap-4 justify-center mt-10">
+                  <a
+                    href={PHONE_HREF}
+                    className="inline-block px-8 py-3 text-lg uppercase font-medium bg-white text-black hover:bg-[#ae7b46] hover:text-white transition duration-400"
+                  >
+                    Call {PHONE_DISPLAY}
+                  </a>
                   <Link
                     href="/#contact"
                     className="inline-block px-8 py-3 text-lg uppercase font-medium border border-white text-white hover:bg-white hover:text-black transition duration-400"

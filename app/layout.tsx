@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import Script from "next/script";
 import { Toaster } from "@/components/ui/sonner";
 import { GTM_ID } from "@/lib/gtm";
+import PhoneClickTracker from "@/components/ui/PhoneClickTracker";
 
 import "./globals.css";
 
@@ -131,45 +132,46 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "FAQPage",
+              // Keep in sync with the visible questions in components/FAQ.tsx
               mainEntity: [
                 {
                   "@type": "Question",
-                  name: "What areas do you serve?",
+                  name: "What services do you offer?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "We serve the Nashville, Tennessee area.",
+                    text: "We handle a wide range of handyman services including drywall repair, painting, furniture assembly, TV mounting, door and window repairs, fence and gate repair, fireplace and chimney services, and general home maintenance.",
                   },
                 },
                 {
                   "@type": "Question",
-                  name: "Do you offer emergency services?",
+                  name: "Do you work in the Nashville area?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "We handle a wide range of handyman services including drywall repair, painting, furniture assembly, TV mounting, door and window repairs, and outdoor maintenance.",
+                    text: "Yes! We proudly serve Nashville and nearby areas. If you’re unsure whether we cover your location, feel free to contact us.",
                   },
                 },
                 {
                   "@type": "Question",
-                  name: "What if I'm not satisfied with the work?",
+                  name: "How do I get a quote?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Your satisfaction is our priority. We work closely with you to ensure all work meets your expectations.",
+                    text: "Just give us a call, send a text, or fill out the contact form. We’ll discuss your project and provide a clear, upfront estimate.",
                   },
                 },
                 {
                   "@type": "Question",
-                  name: "How do you handle scheduling?",
+                  name: "Are you licensed and insured?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "You can request a free quote through our website form, and we'll get back to you shortly to schedule your service.",
+                    text: "Yes, FixRight is fully insured, and we take safety and quality seriously on every job.",
                   },
                 },
                 {
                   "@type": "Question",
-                  name: "Are you insured?",
+                  name: "How soon can you start?",
                   acceptedAnswer: {
                     "@type": "Answer",
-                    text: "Yes, we maintain proper insurance coverage for all our work.",
+                    text: "In most cases, we can schedule your service within a few days, depending on the project and availability.",
                   },
                 },
               ],
@@ -204,6 +206,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           </noscript>
         )}
         {children}
+        <PhoneClickTracker />
         <Toaster />
       </body>
     </html>
